@@ -19,8 +19,8 @@ The proof of concept was planned as four weeks of ~10 hours, starting late Novem
 | Phase | Scope | Status |
 |---|---|---|
 | **1 · Plan library** | Research-based plans for 5K → marathon, 10–24 weeks, all levels; fit to a race or drag onto the timeline; new checks (single-run spike, quality caps, taper depth) | ✅ Done |
-| **2 · Garmin sync** | Activities, health data (HRV, sleep, resting HR) and workouts to the watch through the Garmin Connect Developer Program API | Next |
-| **3 · Readiness & limiters** | Time in zones, race readiness that weighs durability as well as speed, weakness detection with diagnostic sessions | Planned |
+| **2 · Garmin sync** | Activities, activity files and health data (HRV, sleep, resting HR, Body Battery) through Garmin's Personal API; attribution; privacy policy | ✅ Done · workouts to the watch wait for the Training API |
+| **3 · Readiness & limiters** | Effective VDOT and marathon shape, three marathon predictions, cycling credit, training profile with limiter, recovery trends | 🔄 Shape analysis done · time in zones and diagnostic sessions next |
 | **4 · AI assistant** | An opt-in assistant that proposes plan changes you review as a diff (with the checks re-run) before anything is applied | Planned |
 | **5 · Web app** | A hosted version with accounts, for friends to try | Planned |
 

@@ -20,6 +20,7 @@ flowchart TB
   subgraph Rust
     DB[(SQLite)]
     V[Validation<br/>Monday weeks, plausible results]
+    G[Garmin client<br/>activities · files · health]
   end
   subgraph TypeScript
     D[Domain<br/>load · VDOT · plan · weeks · checks]
@@ -27,6 +28,7 @@ flowchart TB
   end
   UI -- actions --> D
   UI -- commands --> V --> DB
+  GC((Garmin Connect)) -. sync .-> G --> DB
   DB -- plan, activities, edits, tests --> UI
 ```
 
@@ -36,10 +38,10 @@ flowchart TB
 
 ## Offline and private
 
-No network calls, no telemetry, no account. Data lives in the OS app-data folder. The only "sync" is your own import of Strava data and, soon, copying workout files to your watch.
+No telemetry, no account, no Kinethos server. Data lives in the OS app-data folder. The **only network access is Garmin sync**: your own data, fetched with your own personal API key, when you sync (and briefly at start-up, unless you turn it off). See [Privacy](/privacy/).
 
 ## Quality
 
-- ~130 TypeScript tests and Rust unit + contract tests, run on every step.
+- ~500 TypeScript tests and Rust unit + contract tests, run on every step.
 - Workout files are **encoded and decoded back** with the FIT SDK and must pass its integrity check.
 - Every interface change is checked on real screenshots before it ships.

@@ -1,63 +1,57 @@
 ---
 title: "Privacy Policy"
-date: 2025-08-21
+date: 2026-11-29
 ---
 
-Kinethos (“we,” “our,” “us”) respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, share, and protect your data when you connect your Garmin account and use our services.
+*Last updated: 29 November 2026.*
 
-## 1. Data We Collect
-When you connect your Garmin account to Kinethos, we may collect the following activity data:
-- Fitness activity details (e.g., running, cycling, strength training sessions)
-- Physiological metrics (e.g., heart rate, steps, calories, sleep, GPS data where available)
-- Device information (Garmin device type, activity sync data)
+Kinethos is a **desktop app** for planning endurance training. It is built to keep your data on your own computer. This policy explains what data it uses, where that data lives, and what leaves your machine (very little).
 
-We do **not** collect payment details or unrelated personal information from Garmin.
+## 1. Where your data lives
 
-## 2. How We Use Your Data
-We process your Garmin activity data to:
-- Provide training insights, coaching, and personalized analytics
-- Track progress toward your goals
-- Improve our services and features
+Everything Kinethos stores is kept **on your computer**, in the app's data folder (on Linux `~/.local/share/app.kinethos.desktop/`, on macOS `~/Library/Application Support/app.kinethos.desktop/`):
 
-We will never sell your data to third parties.
+- your training plan (races, goals, blocks, week edits) and fitness tests;
+- your activities and daily health data synced from Garmin Connect, and the original activity files;
+- your settings.
 
-## 3. Data Sharing
-- **With Garmin**: Your activity data may be transferred to Garmin as part of the synchronization process. Review Garmin’s privacy policy here: <https://www.garmin.com/privacy/connect>.
-- **With third-party services**: We do not share your activity data with third parties except as required by law (e.g., to comply with a legal obligation).
+There is **no Kinethos account, no Kinethos server, no analytics and no telemetry**. We (the people behind Kinethos) never receive your data.
 
-## 4. Consent
-By connecting your Garmin account to Kinethos, you give **explicit consent** for us to collect, process, and transfer your activity data for the purposes outlined above. You may revoke this consent at any time by disconnecting your Garmin account.
+## 2. Garmin Connect
 
-## 5. Data Retention & Deletion
-- We store your activity data only for as long as your account is active.
-- You may request deletion of your account and associated data at any time.
-- Upon revocation of consent, we will promptly delete all synced Garmin data from our systems.
+If you connect Garmin Connect, Kinethos uses Garmin's API with a **personal API key you create** in Garmin Connect (Settings → Personal API token):
 
-## 6. Your Rights
-Depending on your location (e.g., under GDPR), you may have the following rights:
-- Access to your data
-- Correction of inaccurate data
-- Deletion of your data
-- Restriction or objection to processing
-- Data portability
+- **What is fetched:** your activity summaries (sport, date, distance, duration, heart rate, time in heart-rate zones, Garmin training load), the original activity files of your runs and rides from the last 24 months, and daily health data (resting heart rate, overnight HRV, sleep duration and score, Body Battery, average stress).
+- **When:** only when you click **Sync**, and, if you leave it on, a short sync of the last 14 days when the app starts. This is the **only** network access Kinethos makes.
+- **Your key** is checked with Garmin, then stored in a file only your user can read, in the app's data folder. It is never written to the database, logged, or sent anywhere except Garmin.
+- **Revoking access:** delete the key in Kinethos (Settings → Remove key) and revoke it in Garmin Connect. Garmin's own privacy policy applies to your Garmin account: <https://www.garmin.com/privacy/connect>.
 
-You can exercise these rights by contacting us ([hello@kinethos-ai.com](mailto:hello@kinethos-ai.com)).
+Kinethos shows Garmin data with a "Garmin Connect" credit, as Garmin's developer terms require.
 
-## 7. Security
-We implement reasonable administrative, technical, and physical safeguards designed to protect your data. However, no method of transmission or storage is 100% secure.
+## 3. Strava and other files
 
-## 8. Children’s Data
-Kinethos is not intended for children under 16. We do not knowingly collect data from children under 16.
+You can also import a Strava snapshot file you exported yourself. It is read from your disk and stored locally like everything else. Kinethos does not connect to Strava.
 
-## 9. International Transfers
-Your information may be processed and stored in countries outside your country of residence. Where required, we rely on appropriate safeguards for such transfers.
+## 4. How the data is used
 
-## 10. Updates to This Policy
-We may update this Privacy Policy from time to time. If we make significant changes, we will notify you by updating the “Effective Date” and, where required, through additional notice.
+Only to compute what the app shows you: training load, fitness and form, training paces, race predictions, your training profile, recovery trends and the checks on your plan. All of it is computed on your machine with published formulas and rules of thumb that the app names and explains. It is **not medical advice**.
 
-## 11. Contact Us
-If you have questions about this Privacy Policy or how your data is handled, please contact us:
+## 5. Artificial intelligence
 
-**Kinethos**
-Email: [privacy@kinethos-ai.com](mailto:privacy@kinethos-ai.com)
-Website: <https://kinethos-ai.com>
+The current app uses **no artificial intelligence** and sends no data to any AI service. An optional AI assistant is on the roadmap. If it ships, it will be **off by default**, will ask for your explicit consent before any of your data is processed by an AI system, will let you withdraw that consent at any time, and this policy will say which provider is used and for what.
+
+## 6. Sharing
+
+Kinethos does not sell, share or transfer your data to anyone. The only outbound connection is to Garmin, to fetch your own data with your own key.
+
+## 7. Deleting your data
+
+Uninstalling the app leaves its data folder in place so a reinstall keeps your plan. To delete everything, remove the app's data folder (paths in section 1). Your data in Garmin Connect is not affected.
+
+## 8. Future hosted version
+
+A hosted web version with accounts may come later. It would have its own terms and privacy policy, published here **before** any data is collected. It would cover data hosting in the EU, deletion on request, and consent for Garmin data and any AI processing.
+
+## 9. Contact
+
+Questions about this policy or your data: [privacy@kinethos-ai.com](mailto:privacy@kinethos-ai.com).

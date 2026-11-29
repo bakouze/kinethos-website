@@ -35,13 +35,13 @@ Your data lives in the app's data folder (on Linux `~/.local/share/app.kinethos.
 
 {{% steps %}}
 
-### Import your Strava data
+### Connect Garmin
 
-Click **Import Strava data** and pick your activity file. Activities are stored locally; re-importing updates them instead of duplicating.
+Create a personal API key in Garmin Connect (**Settings → Personal API token**), paste it in Kinethos under **Settings → Garmin Connect**, and click **Sync Garmin**. The first sync brings in your history, 24 months of activity files and health data. Everything is stored locally. See [Garmin sync](../features/garmin-sync/).
 
 ### Check where you stand
 
-**Where I stand** shows fitness, fatigue and form across all sports, weekly running and cycling volume, your current paces and your predicted marathon against your goal.
+**Where I stand** shows your readiness, a marathon prediction from your actual training against your goal, your training profile (and its limiter), recovery trends, and load and volume.
 
 ### Set races and goals
 

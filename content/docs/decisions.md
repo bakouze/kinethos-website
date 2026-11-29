@@ -117,6 +117,32 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D70 ✅ | Preview as ghost blocks with Apply / Cancel; drag with a drop highlight; one undo step | Found in testing: a dropped plan looked applied |
 | D71 ✅ | Threshold and return-to-run blocks; target distance editable on any running block | Off-race training |
 
+## Garmin sync
+
+| ID | Decision | Why |
+|---|---|---|
+| D72 ✅ | First sync: all activity summaries, 24 months of activity files; Garmin replaces the Strava snapshot (1:1 match keeps Strava's fields) | Detail for analysis without downloading years of files |
+| D73 ✅ | Load: Relative Effort when known, else Garmin training load rescaled (≈ 2.9) | One scale across sources |
+| D74 ✅ | Personal API key in Settings, stored in a private file, never in the database | Keep the secret out of data and backups |
+| D75 ✅ | Sync on demand plus a short sync at start-up (can be turned off) | Fresh data, still one deliberate network access |
+| D76 ✅ | Long histories: 3Y/5Y ranges, weekly/monthly/quarterly aggregation, year bands; recording errors excluded | 8 years of daily points were unreadable |
+| D77 ✅ | Activity files downloaded in resumable batches; Garmin 404s marked "not available" | 874 of 875 files available |
+| D78 ✅ | Daily health data (resting HR, HRV, sleep, Body Battery, stress), chunked to each endpoint's limit | Recovery signals |
+| D79 ✅ | Charts in the *Storytelling with Data* style; softer, validated palette | Readable takeaways, calmer colours |
+| D87 ✅ | "Garmin Connect" credit on every card showing Garmin data | Garmin's developer terms |
+
+## Shape analysis
+
+| ID | Decision | Why |
+|---|---|---|
+| D80 ✅ | Runalyze-style effective VDOT and marathon shape, plus a profile from activity files | A prediction based on how you actually train |
+| D81 ✅ | Calibrate effective VDOT on races and 30′ tests | Heart-rate estimates read high or low per runner |
+| D82 ✅ | Runalyze's windows; 3M/6M for the profile | Proven defaults |
+| D83 ✅ | *Where I stand* in five sections instead of a new page | One place to answer "where am I?" |
+| D84 ✅ | Tanda (2011) as the headline; VDOT and Runalyze shown as "speed" and "endurance" | Closest to the author's real marathon level |
+| D85 ✅ | Profile: speed, threshold (30–60′), holding the pace, endurance; limiter first | Point training at the weakest area |
+| D86 ✅ | Cycling credited in weekly volume (3:1, commutes 6:1), side by side; readiness over the current marathon block | Research: aerobic gains transfer, running durability doesn't |
+
 ## Ways of working
 
 | ID | Decision | Why |
