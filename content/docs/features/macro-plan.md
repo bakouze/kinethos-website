@@ -12,7 +12,7 @@ The multi-year view: races, goals and training blocks on one timeline.
 - **Zoom** to 1, 3 or 5 years (starting three months back, so recent training stays in view).
 - **Lanes**: one for running, one for cycling. Blocks can't overlap within a lane but can across lanes (e.g. a cycling block during running maintenance).
 - **Races** as diamonds (filled = A race, outlined = B/C, faded = date to be confirmed).
-- **Actual** weekly km from Strava under each lane, and the always-on **commute** baseline in the cycling lane.
+- **Actual** weekly km from your synced activities under each lane, and the always-on **commute** baseline in the cycling lane.
 - **Drag** a block to move it, drag its edges to resize; everything snaps to Monday-based weeks. **Click** a block to edit it, **double-click** a week to open it, **click an empty spot** to add a block there.
 
 ## Blocks

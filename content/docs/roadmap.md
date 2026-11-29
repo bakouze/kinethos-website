@@ -7,7 +7,7 @@ The proof of concept was planned as four weeks of ~10 hours, starting late Novem
 
 | | Scope | Status |
 |---|---|---|
-| **Week 1** | Strava import, *Where I stand* (load, fitness, volume, race estimates) | ✅ Done |
+| **Week 1** | Strava snapshot import (since replaced by Garmin sync), *Where I stand* (load, fitness, volume, race estimates) | ✅ Done |
 | **Week 2** | Races & goals, block library, multi-year timeline with drag-and-drop, macro checks | ✅ Done |
 | **Week 3** | Structured workouts, week and season views, fitness tests, week checks, combined load | ✅ Done |
 | **Week 4** | Race results as fitness, Garmin FIT encoder, app-wide undo, dd/mm/yyyy dates, navigation, Linux & macOS builds | ✅ Done |

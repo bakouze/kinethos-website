@@ -16,7 +16,7 @@ description: "Plan your next five years of training, not just your next race. An
 
 <div class="hx:mb-12">
 {{< hextra/hero-subtitle >}}
-  Kinethos turns your Strava history and long-term goals into a visual multi-year plan&nbsp;<br class="hx:sm:block hx:hidden" />you can drag, drop and check, from five years down to next Tuesday's intervals.
+  Kinethos turns your Garmin training history and long-term goals into a visual multi-year plan&nbsp;<br class="hx:sm:block hx:hidden" />you can drag, drop and check, from five years down to next Tuesday's intervals.
 {{< /hextra/hero-subtitle >}}
 </div>
 
@@ -30,7 +30,7 @@ description: "Plan your next five years of training, not just your next race. An
 {{< hextra/feature-grid >}}
   {{< hextra/feature-card
     title="Where I stand"
-    subtitle="Import your Strava history and see fitness, fatigue and form across all sports, weekly volume, and your predicted marathon against your goal."
+    subtitle="Sync your Garmin history and see readiness, recovery trends, your training profile and a marathon prediction from how you actually train, against your goal."
   >}}
   {{< hextra/feature-card
     title="A multi-year timeline"
@@ -45,12 +45,12 @@ description: "Plan your next five years of training, not just your next race. An
     subtitle="Each week becomes real sessions (intervals, threshold, marathon pace, long runs) with paces from your current fitness, ready for your Garmin."
   >}}
   {{< hextra/feature-card
-    title="Fitness you can measure"
-    subtitle="30-minute tests and race results update your VDOT, paces and marathon prediction, so you always know how far you are from the goal."
+    title="Plans that fit the race"
+    subtitle="A research-based plan library for the 5K to the marathon, 10 to 24 weeks, at any volume: fit it to a race and it lands as editable blocks."
   >}}
   {{< hextra/feature-card
     title="Private by design"
-    subtitle="A desktop app for Linux and macOS. No account, no cloud, no tracking: your training data stays on your machine."
+    subtitle="A desktop app for Linux and macOS. No account, no Kinethos server, no tracking: your data stays on your machine, and the only connection is your own Garmin sync."
   >}}
 {{< /hextra/feature-grid >}}
 

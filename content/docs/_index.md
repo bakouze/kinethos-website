@@ -3,7 +3,7 @@ title: Documentation
 toc: false
 ---
 
-Kinethos is an **offline desktop app for macro training planning**: it turns your Strava history and long-term goals into a multi-year plan of training blocks, the weeks inside them, and structured sessions, and checks every change with rules you can read.
+Kinethos is a **local-first desktop app for macro training planning**: it turns your Garmin training history and long-term goals into a multi-year plan of training blocks, the weeks inside them, and structured sessions, and checks every change with rules you can read.
 
 {{< cards >}}
   {{< card link="getting-started/" title="Getting started" subtitle="Install, import, first plan" >}}
@@ -19,7 +19,7 @@ Kinethos is an **offline desktop app for macro training planning**: it turns you
 
 ```mermaid
 flowchart LR
-  S[Strava history] --> I[Import]
+  S[Garmin Connect] --> I[Sync]
   I --> W[Where I stand<br/>fitness · volume · VDOT]
   G[Races & goals] --> M[Macro plan<br/>blocks on a timeline]
   W --> M
