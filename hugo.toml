@@ -56,8 +56,8 @@ enableGitInfo = true
     pageRef = "/docs"
     weight = 2
   [[menu.main]]
-    name = "Blog post"
-    url = "https://slowfwd.fr/blog/kinethos-macro-training-planner-prfaq/"
+    name = "Blog"
+    pageRef = "/blog"
     weight = 3
   [[menu.main]]
     name = "Search"
