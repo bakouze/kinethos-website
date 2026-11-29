@@ -13,7 +13,9 @@ Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds 
 | Taper | Each future A race falls in the **last week of a taper** | Warning |
 | Recovery | A recovery block starts the week after each A race or marathon; ≥ 2 weeks after a marathon | Warning (note if short) |
 | Coverage gap | Running weeks with no block before the plan horizon | Warning ≥ 2 weeks, note for 1 |
-| Volume jump | Week km more than **+15 %** above the highest of the previous 3 weeks (and ≥ 5 km); recovery blocks exempt; past weeks use actual km | Warning |
+| Volume jump | Week km more than **+15 %** above the highest of the previous 3 weeks (and ≥ 5 km); recovery blocks exempt; past weeks use actual km. A note since a 2025 study found no link between weekly increases and injury (see *single-run spike*) | Note |
+| Taper depth | The taper's last week vs the peak before it: flagged outside a 35–70 % cut (best results at 41–60 %, Bosquet et al. 2007) | Note |
+| Plan start | Next planned week > 30 % (and ≥ 8 km) above the last 2–4 weeks' actual average | Warning |
 | A races too close | Less than 8 weeks apart (12 if both are marathons) | Warning |
 | Goal fit | Peak km in the 16 weeks before a marathon vs a typical peak: 2:45 → 110 · 2:50 → 100 · 3:00 → 90 · 3:10 → 80 · 3:20 → 70 · 3:40 → 60 · else 50 km/week | Warning if below, note if it fits |
 | Long-term goal | No matching race planned before the goal date | Note |
@@ -29,6 +31,9 @@ Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds 
 | Load before a key run | Gym, or a ride ≥ 60 km / 2.5 h, the day before a key run | Warning |
 | Load spike | ACWR above 1.5 on any day; days within 7 days after a race are excluded | Warning |
 | Edited volume | Your edits change the week's running by more than 10 % | Note |
+| Single-run spike | A run > 10 % longer than the longest run of the previous 30 days (planned or actual, races excluded). In 5,200 runners this raised the injury rate 1.5–2.3× (Frandsen et al. 2025, *BJSM*) | Warning |
+| Quality caps | Work at one intensity in one session above Daniels' caps for the week (T 10 %, I 8 % or 10 km, R 5 % or 8 km, M 20 % or 29 km); race weeks skipped | Note, warning above 125 % |
+| Long-run duration | Long run over its block's time limit (90′–180′ by distance; 180′ in a marathon build, else 150′) | Note |
 
 ## Season
 

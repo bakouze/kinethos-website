@@ -17,7 +17,7 @@ The multi-year view: races, goals and training blocks on one timeline.
 
 ## Blocks
 
-Each block has a type (recovery, aerobic base, aerobic volume, maintenance, 5K/10K speed, marathon build, taper, off-season; cycling block, cycling maintenance), a length and an **absolute weekly volume**: a ramp from *start km* to *peak km*, with an optional **cutback week** every 3rd, 4th or 5th week. Any single week can be overridden. Edits preview live on the timeline and in the checks before you save.
+Each block has a type (recovery, aerobic base, aerobic volume, maintenance, speed / VO2max, threshold, return to run, marathon build, taper, off-season; cycling block, cycling maintenance), an optional target distance (see the [plan library](../plan-library/)), a length and an **absolute weekly volume**: a ramp from *start km* to *peak km*, with an optional **cutback week** every 3rd, 4th or 5th week. Any single week can be overridden. Edits preview live on the timeline and in the checks before you save.
 
 ## Races and goals
 

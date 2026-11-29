@@ -93,6 +93,30 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D56 ✅ | Load spikes ignore the days after a race | The marathon itself flagged two weeks |
 | D57 ✅ | Dates as dd/mm/yyyy everywhere; ≤ 2 clicks between views | Locale-independent; faster navigation |
 
+## Roadmap after the proof of concept
+
+| ID | Decision | Why |
+|---|---|---|
+| D58 ✅ | Phases: plan library → Garmin sync → readiness & limiters → AI assistant → web app | Each builds on the previous one |
+| D59 ✅ | The desktop app stays offline when a web version exists; one UI over two backends | Keep the private mode |
+| D60 ✅ | AI through MCP first, proposals only: the AI suggests changes, you review a diff with the checks re-run, accept = one undo step | The rules stay the source of truth |
+| D61 ✅ | Plan library for all levels, parameterized by distance, length and peak volume | Friends at other levels later |
+| D62 ✅ | Garmin Connect Developer Program API as the data source; no Strava API | Strava's API terms (June 2026) bar AI use and analytics processing |
+
+## Plan library
+
+| ID | Decision | Why |
+|---|---|---|
+| D63 ✅ | One blended, explainable method (Daniels, Pfitzinger, Hansons, Bosquet) with emphasis variants | One generator to test and explain |
+| D64 ✅ | Fit a plan to a race, or drag it onto the timeline | Both ways of planning |
+| D65 ✅ | Level = peak weekly km; Kinethos suggests it | Volume is what changes the plan |
+| D66 ✅ | Single-run spike check (> 10 % of the 30-day longest run); weekly ramp becomes a note | Evidence from a 5,200-runner study |
+| D67 ✅ | Distance-specific sessions and patterns, runs per week by level, long-run and quality caps | Plans that fit the race |
+| D68 ✅ | Phase shares, minimums and taper shapes per distance | From the research |
+| D69 ✅ | New checks: spike, quality caps, long-run duration, taper depth, plan start | Catch what the library could still get wrong |
+| D70 ✅ | Preview as ghost blocks with Apply / Cancel; drag with a drop highlight; one undo step | Found in testing: a dropped plan looked applied |
+| D71 ✅ | Threshold and return-to-run blocks; target distance editable on any running block | Off-race training |
+
 ## Ways of working
 
 | ID | Decision | Why |

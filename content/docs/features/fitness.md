@@ -1,6 +1,6 @@
 ---
 title: Fitness tests
-weight: 5
+weight: 6
 ---
 
 Paces only help if they match your fitness. Kinethos measures it, instead of guessing.

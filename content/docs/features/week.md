@@ -1,6 +1,6 @@
 ---
 title: Week
-weight: 4
+weight: 5
 ---
 
 Every week of the plan becomes concrete sessions you can see, move and edit.

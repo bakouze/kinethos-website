@@ -1,6 +1,6 @@
 ---
 title: Garmin workouts
-weight: 6
+weight: 7
 ---
 
 {{< callout type="info" >}}
