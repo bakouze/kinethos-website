@@ -1,0 +1,17 @@
+---
+title: Features
+weight: 2
+---
+
+Kinethos has four views, from the big picture to the single session.
+
+{{< cards >}}
+  {{< card link="where-i-stand/" title="Where I stand" subtitle="Fitness, fatigue, form, volume, fitness vs goal" >}}
+  {{< card link="macro-plan/" title="Macro plan" subtitle="Races, goals, blocks on a multi-year timeline" >}}
+  {{< card link="season/" title="Season" subtitle="Planned vs actual, week by week, 3–6 months" >}}
+  {{< card link="week/" title="Week" subtitle="Structured sessions, editing, week checks" >}}
+  {{< card link="fitness/" title="Fitness tests" subtitle="30′ tests and race results drive paces" >}}
+  {{< card link="garmin/" title="Garmin workouts" subtitle="FIT workout files for your watch" >}}
+{{< /cards >}}
+
+Every change in any view goes into one **undo history** (button in the header, or Ctrl+Z).

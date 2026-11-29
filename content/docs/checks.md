@@ -1,0 +1,35 @@
+---
+title: Checks
+weight: 4
+---
+
+Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds are widely used rules of thumb, not prescriptions, and are labelled as such in the app. Findings can be ignored.
+
+## Macro plan
+
+| Check | Rule | Severity |
+|---|---|---|
+| Overlap | Two blocks overlap in one lane | Must fix |
+| Taper | Each future A race falls in the **last week of a taper** | Warning |
+| Recovery | A recovery block starts the week after each A race or marathon; ≥ 2 weeks after a marathon | Warning (note if short) |
+| Coverage gap | Running weeks with no block before the plan horizon | Warning ≥ 2 weeks, note for 1 |
+| Volume jump | Week km more than **+15 %** above the highest of the previous 3 weeks (and ≥ 5 km); recovery blocks exempt; past weeks use actual km | Warning |
+| A races too close | Less than 8 weeks apart (12 if both are marathons) | Warning |
+| Goal fit | Peak km in the 16 weeks before a marathon vs a typical peak: 2:45 → 110 · 2:50 → 100 · 3:00 → 90 · 3:10 → 80 · 3:20 → 70 · 3:40 → 60 · else 50 km/week | Warning if below, note if it fits |
+| Long-term goal | No matching race planned before the goal date | Note |
+| Consistency | Weeks below the goal's minimum, outside recovery/taper/off-season | Warning |
+
+## Week
+
+| Check | Rule | Severity |
+|---|---|---|
+| Hard after hard | Two **key runs** (quality session or long run ≥ 20 km) on consecutive days. Suggests moving the moved session back, or the nearest valid day, or a swap | Warning + one-click fix |
+| Long-run share | Long run above 33 % of the week's running (weeks ≥ 30 km) | Note, warning above 40 % |
+| No rest day | A run, gym or training ride every day (commutes don't count) | Warning |
+| Load before a key run | Gym, or a ride ≥ 60 km / 2.5 h, the day before a key run | Warning |
+| Load spike | ACWR above 1.5 on any day; days within 7 days after a race are excluded | Warning |
+| Edited volume | Your edits change the week's running by more than 10 % | Note |
+
+## Season
+
+▲ marks **planned ramps** above +15 % (running) and **load spikes** (ACWR > 1.5, races excluded) on the season charts, with a banner listing the weeks.

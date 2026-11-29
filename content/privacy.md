@@ -1,16 +1,6 @@
 ---
 title: "Privacy Policy"
-description: ""
-summary: ""
 date: 2025-08-21
-lastmod: 2025-08-21
-draft: false
-type: "legal"
-seo:
-  title: "" # custom title (optional)
-  description: "" # custom description (recommended)
-  canonical: "" # custom canonical URL (optional)
-  noindex: false # false (default) or true
 ---
 
 Kinethos (“we,” “our,” “us”) respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, share, and protect your data when you connect your Garmin account and use our services.

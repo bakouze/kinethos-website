@@ -1,6 +1,5 @@
-.env
-.netlify
+public/
+resources/_gen/
 .hugo_build.lock
-node_modules
-public
-resources
+hugo_stats.json
+node_modules/

@@ -1,0 +1,102 @@
+---
+title: Decision log
+weight: 6
+---
+
+Every product, data and design decision taken while building the proof of concept, with the reasoning behind it, so it can be reviewed and revisited. IDs match the project's internal log; superseded decisions say what replaced them.
+
+{{< callout type="info" >}}
+Most decisions were made in late November 2026, while building the proof of concept with Claude (Anthropic's AI assistant) as a pair-programmer. Status: ✅ implemented · ⏳ next · 🔁 superseded.
+{{< /callout >}}
+
+## Product & scope
+
+| ID | Decision | Why |
+|---|---|---|
+| D01 ✅ | Build it for one athlete first (the author) | Real data and real goals make every feature testable; the PR/FAQ still describes the broader audience |
+| D02 ✅ | Plan **running + cycling** only; other activities count toward load but aren't planned | Keep the PoC small; `sport` stays generic so triathlon and Hyrox can be added later |
+| D03 ✅ | **Offline, private desktop app** for Linux and macOS | No account, no cloud, no tracking |
+| D04 ✅ | Four weeks of ~10 h; when Week 3 doubled in scope, split it over Weeks 3–4 instead of delaying | Protect the timeline |
+| D05 ✅ | Problem statement, PR/FAQ, plan and this log versioned with the code | Decisions stay reviewable |
+| D06 ✅ | Reuse the original project repository (private) | The earlier prototype stays in history |
+
+## Data & training load
+
+| ID | Decision | Why |
+|---|---|---|
+| D07 ✅ | Strava's **bulk export** is the canonical source; a one-off snapshot bootstrapped the build | The export takes hours to arrive; both map to one activity format |
+| D08 ✅ | Load = Strava **Relative Effort** (duration × sport factor as fallback); CTL 42 d, ATL 7 d, TSB = CTL − ATL | Relative Effort is already heart-rate based |
+| D09 ✅ | Exclude activities faster than plausible for their sport | e.g. a jet-ski outing logged as rowing |
+| D10 ✅ | Commute = recorded rides for actuals, an always-on ~135 km/week baseline (with exception weeks) in the plan | Real-life disruptions show up in the data, not as missing data |
+| D11 ✅ | Heart-rate zones from the athlete's own max HR, not age formulas | Age formulas are often far off |
+
+## Architecture & engineering
+
+| ID | Decision | Why |
+|---|---|---|
+| D12 ✅ | Tauri 2 + React/TS + Rust + SQLite; all planning logic in pure, tested TypeScript; one shared JSON shape guarded by contract fixtures | Small native app, testable logic, TS and Rust can't drift |
+| D13 ✅ | **Rules first**, AI later; every finding has severity, reason and fix | Deterministic, explainable, offline |
+| D14 ✅ | Hand-written SVG charts on a validated colour palette | Full control, consistent in light and dark |
+| D15 ✅ | Optimistic UI: update the screen, then save; reload on error | Snappy editing |
+
+## Macro planning model
+
+| ID | Decision | Why |
+|---|---|---|
+| D16 ✅ | Horizontal timeline, weeks snap to Mondays, 1/3/5-year zoom with 3 months of history and a 6-week margin | A race at the 1-year mark stays visible with its recovery |
+| D17 ✅ | One lane per sport; no overlap within a lane | Running blocks follow each other; cycling can overlap running |
+| D18 ✅ | **Absolute km/week**: ramp start → peak, cutback every N weeks, per-week overrides | Concrete and editable |
+| D19 ✅ | Three goal types: race target, long-term target, consistency | The consistency goal targets the post-race slump |
+| D20 ✅ | One plan for now; schema ready for scenarios | Keep the PoC simple |
+| D21 ✅ | Seed an endurance-first draft season, **once** | Shorter-distance results predicted a much faster marathon than raced: endurance, not speed, was the limiter |
+| D22 ✅ | Macro checks: taper, recovery, gaps, +15 % jumps, A races too close, goal fit, consistency | See [Checks](../checks/) |
+| D23 ✅ | Five phase colours for block types; narrow blocks get a short label | Readable at a glance |
+| D24 🔁 | Undo for blocks only | Replaced by D55 |
+| D25 ✅ | Deleting a race deletes its race goals; confirmation inline, never a browser dialog | Consistency |
+| D26 ✅ | The draft's only warning (+20 % into the volume block) fixed in the app by starting at 55 km | The Week 2 exit criterion |
+
+## Weeks, workouts & fitness
+
+| ID | Decision | Why |
+|---|---|---|
+| D27 ✅ | Sessions generated from a **weekly pattern** per block type (default 6 runs, long run Sunday) | Patterns scale with the block's km |
+| D28 ✅ | Gym Tuesday + Thursday after the quality run | "Hard days hard, easy days easy" |
+| D29 ✅ | **Fully structured workouts** from a progressive library | Real sessions, ready for a watch |
+| D30 ✅ | Store only **per-week edits** on top of generated weeks | Untouched weeks follow plan changes |
+| D31 ✅ | **All paces from current fitness** (VDOT), not from the goal | Training at goal pace before having the fitness is how injuries happen |
+| D32 ✅ | **30-minute tests** every 4–6 weeks drive fitness and the goal gap | Measure, don't guess |
+| D33 ✅ | Planned load on the Relative Effort scale, calibrated on history; ACWR across all sports | One load picture |
+| D34 ✅ | Week checks: hard after hard (with one-click fix), long-run share, rest day, load before key runs, load spikes, edited volume | See [Checks](../checks/) |
+| D35 ✅ | Race on race day, rest after; race km on top of the taper | Taper volume stays meaningful |
+| D36 ✅ | Cycling block rides Wednesday 35 % / Saturday 65 % | Weekend long ride |
+| D40 ✅ | Week edits stored as one JSON document per week; empty = follow the plan | Simple and atomic |
+| D41 ✅ | Reject implausible test results | Catch typos |
+| D42 ✅ | Ignored findings stored by a stable id | They come back if the situation changes |
+| D43 ✅ | Session titles follow their steps until renamed | Found in testing: 6→4 reps kept "6×1 km" |
+| D44 ✅ | Generated weeks add up to the block's km; races don't count as ramps | Found in testing: warm-up minimums hid a real jump |
+| D45 ✅ | Fitness gap measured against the next marathon goal | The goal that matters now |
+| D46 ✅ | Season view: planned columns vs actual dots, ramps flagged | One measure per chart |
+| D47 ✅ | Fitness trend: faster at the top, goal as a reference line | The first version from 0:00 was unreadable |
+
+## Export, polish & packaging
+
+| ID | Decision | Why |
+|---|---|---|
+| D48 ⏳ | Garmin: FIT workout files over USB, pace-range targets | Garmin Connect doesn't import workout files; calendar sync would need a partner API and break offline |
+| D49 ⏳ | *Send to watch* exports a whole week | One action per week |
+| D50 ✅ | Race results count as fitness points; the most recent point wins | A race is the best fitness test |
+| D51 ✅ | AppImage + Arch package built locally; macOS `.dmg` built in CI, ad-hoc signed | Tauri can't cross-compile macOS; unsigned apps show as "damaged" on Apple Silicon |
+| D52 ✅ | Full Strava export importer moved after the PoC | Keep the snapshot until the export is needed |
+| D53 ⏳ | Plan the real season in a guided session after the marathon | Use the race result |
+| D54 ✅ | Encode workouts with Garmin's official FIT SDK, pinned; round-trip tests | Files the watch accepts |
+| D55 ✅ | App-wide undo for every change (Ctrl+Z) | Replaces D24 |
+| D56 ✅ | Load spikes ignore the days after a race | The marathon itself flagged two weeks |
+| D57 ✅ | Dates as dd/mm/yyyy everywhere; ≤ 2 clicks between views | Locale-independent; faster navigation |
+
+## Ways of working
+
+| ID | Decision | Why |
+|---|---|---|
+| D37 ✅ | The AI assistant never captures the screen; the author shares screenshots | Privacy |
+| D38 ✅ | After every step: type-check, all tests, commit, push; UI verified on screenshots | Small, safe steps |
+| D39 ✅ | Public writing only on approval, marked as AI-assisted, without personal details | Trust |
