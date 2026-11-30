@@ -161,6 +161,8 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D94 ✅ | A click shows the session (workout profile, key numbers, steps); editing is behind an *Edit* button | Looking shouldn't risk changing; a workout's shape reads faster as a picture |
 | D95 ✅ | *This week in the plan*: block, purpose, km strip, week shape and what it trains | Each week in its context; minutes show the stimulus, not a gains forecast |
 | D96 ✅ | The km strip split into easy, moderate and hard: done weeks from heart-rate zones, planned weeks from paces | See whether the weeks you ran matched the intensity the plan asked for |
+| D97 ✅ | Personal heart-rate zones from your 30′ tests (Friel's threshold zones), max heart rate measured, each run scored against the test before it | Watch defaults guess from max heart rate; your tests measure |
+| D98 ✅ | Time spent in each zone over 4, 12 or 26 weeks; the menu stays in view | Asked for while using it |
 
 ## Ways of working
 

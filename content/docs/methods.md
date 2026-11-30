@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 51 methods, 30 sources (10 A, 20 B, 16 C, 5 definitions).
+In total: 57 methods, 33 sources (10 A, 22 B, 19 C, 6 definitions).
 
 ## Shape & race
 
@@ -70,6 +70,12 @@ In total: 51 methods, 30 sources (10 A, 20 B, 16 C, 5 definitions).
 | **VDOT** | **B** · Published model or practice | A running fitness score from a race or test result: the VO2max that would explain the performance, if running economy were average. | [Daniels & Gilbert 1979](#src-danielsgilbert1979), [Daniels' Running Formula](#src-danielsformula) |
 | **Training paces (E, M, T, I, R)** | **B** · Published model or practice | Paces for each kind of session, derived from the VDOT. | [Daniels' Running Formula](#src-danielsformula), [Daniels & Gilbert 1979](#src-danielsgilbert1979) |
 | **30-minute test** | **B** · Published model or practice | 15′ warm-up, 30′ all-out, cool-down: the distance covered gives a VDOT that drives every pace. | [Daniels & Gilbert 1979](#src-danielsgilbert1979) |
+| **Threshold heart rate (LTHR)** | **B** · Published model or practice | The heart rate you can hold for about an hour, from your 30′ tests: the anchor of your personal zones. | [Friel: Setting zones](#src-frielzones), [McGehee et al. 2005](#src-mcgehee2005) |
+| **Personal heart-rate zones** | **B** · Published model or practice | Seven running zones as percentages of your threshold heart rate, to enter in Garmin Connect and to score your runs. | [Friel: Setting zones](#src-frielzones), [Garmin: Heart rate zones](#src-garminhrzones) *(context)*, [Treff et al. 2019](#src-treff2019) *(context)* |
+| **Max heart rate, measured** | **C** · Kinethos heuristic | The highest heart rate in your activity files, held for 5 seconds: it caps the top zone. | [Garmin: Heart rate zones](#src-garminhrzones) *(context)* |
+| **Heart-rate guide for planned steps** | **C** · Kinethos heuristic | A heart-rate range next to each planned pace, from your threshold HR: a ceiling for easy running, a check for steady efforts. | [Friel: Setting zones](#src-frielzones) *(context)*, [Daniels' Running Formula](#src-danielsformula) *(context)* |
+| **Easy runs above easy heart rate** | **C** · Kinethos heuristic | How much of your easy-paced runs was spent at Z3 or above: easy runs drifting into moderate effort. | [Seiler 2010](#src-seiler2010) *(context)*, [Friel: Setting zones](#src-frielzones) *(context)* |
+| **Time in heart-rate zones** | Definition | Running time spent in each of your heart-rate zones over the last 4, 12 or 26 weeks. | [Friel: Setting zones](#src-frielzones) *(context)*, [Treff et al. 2019](#src-treff2019) *(context)* |
 | **Fitness trend and goal gap** | Definition | VDOT from each test and race over time, and the VDOT the marathon goal needs. | – |
 
 ## Week checks
@@ -85,7 +91,7 @@ In total: 51 methods, 30 sources (10 A, 20 B, 16 C, 5 definitions).
 | **Planned session load** | **C** · Kinethos heuristic | The load a planned session is expected to add, on the same scale as the activities' training load, so plan and actual can share one chart. | [Strava: Relative Effort](#src-stravare) *(context)* |
 | **Workout profile** | Definition | A planned session drawn step by step: each bar's width is the step's time (or distance) and its height the target speed, so faster steps stand taller. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
 | **What the week trains** | **B** · Published model or practice | The week's running minutes grouped by the quality each pace develops, where the week sits in its block, and how much of it is easy. | [Daniels' Running Formula](#src-danielsformula), [Seiler 2010](#src-seiler2010) *(context)* |
-| **Intensity mix, week by week** | **C** · Kinethos heuristic | How each week's running time splits into easy, moderate and hard: what you did in past weeks, what the plan asks from this week on. | [Seiler 2010](#src-seiler2010) *(context)*, [Garmin: Heart rate zones](#src-garminhrzones) *(context)* |
+| **Intensity mix, week by week** | **C** · Kinethos heuristic | How each week's running time splits into easy, moderate and hard: what you did in past weeks, what the plan asks from this week on. | [Seiler 2010](#src-seiler2010) *(context)*, [Treff et al. 2019](#src-treff2019) *(context)*, [Friel: Setting zones](#src-frielzones) *(context)*, [Garmin: Heart rate zones](#src-garminhrzones) *(context)* |
 | **Edited volume** | Definition | How much your edits added to or removed from the generated week. | – |
 
 ## Plan checks
@@ -125,6 +131,8 @@ In total: 51 methods, 30 sources (10 A, 20 B, 16 C, 5 definitions).
   *VDOT and training paces; what each intensity is for (E: base and injury resistance; M: race pace; T: threshold, lactate clearance; I: VO2max; R: speed and economy); four training phases; per-session limits: T ≤ 10 % of the week; I ≤ 8 % or 10 km; R ≤ 5 % or 8 km; M ≤ 20 %, 29 km or 110 minutes; long runs ≤ 150 minutes.*
 - <a id="src-frieldecoupling"></a>Friel J. Aerobic endurance and decoupling. TrainingPeaks. [www.trainingpeaks.com/learn/articles/aerobic-endurance-and-decoupling/](https://www.trainingpeaks.com/learn/articles/aerobic-endurance-and-decoupling/) · checked 2026-11-30.  
   *Pace-to-heart-rate decoupling between the halves of a steady session; under 5 % means sound aerobic endurance at that intensity.*
+- <a id="src-frielzones"></a>Friel J. Joe Friel's Quick Guide to Setting Zones. TrainingPeaks; 2012 (updated 2026). Originally TrainingBible.com, 2009. [www.trainingpeaks.com/learn/articles/joe-friel-s-quick-guide-to-setting-zones/](https://www.trainingpeaks.com/learn/articles/joe-friel-s-quick-guide-to-setting-zones/) · checked 2026-11-30.  
+  *Running LTHR: a 30′ solo time trial run as a race, lap at 10′, average HR of the last 20′. Running zones as % of LTHR: Z1 < 85, Z2 85–89, Z3 90–94, Z4 95–99, Z5a 100–102, Z5b 103–106, Z5c > 106.*
 - <a id="src-gabbett2016"></a>Gabbett TJ. The training–injury prevention paradox: should athletes be training smarter and harder? Br J Sports Med. 2016;50(5):273–280. [doi:10.1136/bjsports-2015-095788](https://doi.org/10.1136/bjsports-2015-095788) · checked 2026-11-30.  
   *Acute:chronic workload ratio; spikes above about 1.5 were linked with injury in team sports.*
 - <a id="src-garminbodybattery"></a>Garmin. Body Battery. [www.garmin.com/en-US/blog/?p=28160](https://www.garmin.com/en-US/blog/?p=28160) · checked 2026-11-30.  
@@ -141,6 +149,8 @@ In total: 51 methods, 30 sources (10 A, 20 B, 16 C, 5 definitions).
   *Resilience (durability) as a fourth determinant of endurance performance beside VO2max, threshold and economy.*
 - <a id="src-maunder2021"></a>Maunder E, Seiler S, Mildenhall MJ, Kilding AE, Plews DJ. The importance of 'durability' in the physiological profiling of endurance athletes. Sports Med. 2021;51(8):1619–1628. [doi:10.1007/s40279-021-01459-0](https://doi.org/10.1007/s40279-021-01459-0) · checked 2026-11-30.  
   *Durability: when and how much physiology deteriorates during prolonged exercise, missed by testing rested athletes.*
+- <a id="src-mcgehee2005"></a>McGehee JC, Tanner CJ, Houmard JA. A comparison of methods for estimating the lactate threshold. J Strength Cond Res. 2005;19(3):553. [doi:10.1519/15444.1](https://doi.org/10.1519/15444.1) · checked 2026-11-30.  
+  *Running velocity and HR at lactate threshold estimated from a 30′ time trial did not differ significantly from the laboratory criterion.*
 - <a id="src-nielsen2014"></a>Nielsen RØ, Parner ET, Nohr EA, Sørensen H, Lind M, Rasmussen S. Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury. J Orthop Sports Phys Ther. 2014;44(10):739–747. [doi:10.2519/jospt.2014.5164](https://doi.org/10.2519/jospt.2014.5164) · checked 2026-11-30.  
   *Novice runners who progressed weekly distance by more than 30 % had more of some injury types.*
 - <a id="src-plews2013"></a>Plews DJ, Laursen PB, Stanley J, Kilding AE, Buchheit M. Training adaptation and heart rate variability in elite endurance athletes: opening the door to effective monitoring. Sports Med. 2013;43(9):773–781. [doi:10.1007/s40279-013-0071-8](https://doi.org/10.1007/s40279-013-0071-8) · checked 2026-11-30.  
@@ -169,5 +179,7 @@ In total: 51 methods, 30 sources (10 A, 20 B, 16 C, 5 definitions).
   *Some VO2max gains transfer between modes, but cross-training never beat sport-specific training.*
 - <a id="src-tanda2011"></a>Tanda G. Prediction of marathon performance time on the basis of training indices. J Hum Sport Exerc. 2011;6(3):511–520. [doi:10.4100/jhse.2011.63.05](https://doi.org/10.4100/jhse.2011.63.05) · checked 2026-11-30.  
   *Marathon pace from mean weekly km and mean training pace over the 8 weeks before the race. 22 runners, 46 marathons of 2:47–3:36, standard error ≈ 4 min.*
+- <a id="src-treff2019"></a>Treff G, Winkert K, Sareban M, Steinacker JM, Sperlich B. The polarization-index: a simple calculation to distinguish polarized from non-polarized training intensity distributions. Front Physiol. 2019;10:707. [doi:10.3389/fphys.2019.00707](https://doi.org/10.3389/fphys.2019.00707) · checked 2026-11-30.  
+  *Training intensity is commonly split by physiological thresholds into a three-zone model (low, threshold, high), the model predominantly used in research.*
 - <a id="src-watson2015"></a>Watson NF, Badr MS, Belenky G, et al. Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep. 2015;38(6):843–844. [doi:10.5665/sleep.4716](https://doi.org/10.5665/sleep.4716) · checked 2026-11-30.  
   *Adults aged 18–60 should sleep 7 hours or more a night on a regular basis.*
