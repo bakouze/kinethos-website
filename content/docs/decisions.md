@@ -172,6 +172,7 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D105 ✅ | The library's recovery block stays within the recovery limit; a week shows its block's plan checks | A recovery block at 66 km/week was flagged in the plan but not in its weeks |
 | D106 📋 | Next phases: a friends edition (own app, shared plan files, Windows), more watches (files first, then Polar and Coros; Apple Watch through files), and a coaching platform in the long term | To support athletes the author coaches, whatever watch they wear |
 | D107 🚧 | Friends edition: no built-in personal defaults, a first-run setup, plans shared as files (accepting replaces only the weeks and sport they cover, transitions flagged) and progress files back (summaries only); downloads from this site | Friends can install it for their own goals, and a coach can send plans and follow progress without accounts |
+| D108 ✅ | A Kinethos brand: an "instrument" look, dark first, glacier blue with an ice-white snow cap, a mark of successive summits (and the same climbs as weekly bars), summits as race markers, Inter Tight, Inter and JetBrains Mono; see [Brand](../brand/) | It looked like a default app; friends now install it |
 
 ## Ways of working
 

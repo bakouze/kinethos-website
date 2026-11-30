@@ -8,8 +8,8 @@ enableGitInfo = true
   path = "github.com/imfing/hextra"
 
 [params]
-  description = "Plan your next five years of training, not just your next race. An offline macro training planner for runners who ride."
-  defaultTheme = "system"
+  description = "Plan the seasons, not just the week. A local-first training planner that explains every number."
+  defaultTheme = "dark"
   displayUpdatedDate = true
   dateFormat = "2 January 2006"
 
@@ -18,10 +18,10 @@ enableGitInfo = true
     displayLogo = true
     width = "wide"
     [params.navbar.logo]
-      path = "icon.svg"
-      dark = "icon.svg"
-      width = 28
-      height = 28
+      path = "logo-light.svg"
+      dark = "logo-dark.svg"
+      width = 32
+      height = 32
 
   [params.page]
     width = "wide"

@@ -29,6 +29,7 @@ The proof of concept was planned as four weeks of ~10 hours, starting late Novem
 | **5 · Web app** | A hosted version with accounts, for friends to try | Planned |
 | **6 · Friends edition** | Install on Windows, macOS or Linux; a first-run setup (your watch, your goal race, a recent result) instead of the author's defaults; plans shared as files between a coach and an athlete, with a progress file back; downloads and automatic updates | In progress: first-run setup and plan and progress files done; Windows builds and downloads next |
 | **7 · More watches** | Import FIT, GPX and TCX files from any watch (or watch a folder), including Apple Watch through an iPhone export app; automatic sync for Polar and Coros. No Strava API | Planned |
+| **9 · Brand** | One look across app, icon and website: dark-first "instrument" style, the successive-summits mark, summit race markers, bundled fonts, a validated data palette, this site restyled | Done (December 2026) |
 | **8 · Coaching platform** | Athlete and coach accounts on the web app: a coach plans for several athletes, both see the same plan and checks, comments on sessions; server-side sync with Garmin, Coros, Polar and Suunto | Long term |
 
 Order: 6 → 7 → 4 → 5 → 8. Why these watches: Garmin dominates data-focused runners, Apple Watch is the most common watch among new runners but has no desktop or web API (files only, or an iPhone app), Coros is the fastest-growing brand, and every brand exports FIT files.

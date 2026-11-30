@@ -1,28 +1,28 @@
 ---
 title: Kinethos
 layout: hextra-home
-description: "Plan your next five years of training, not just your next race. An offline macro training planner for runners who ride."
+description: "Plan the seasons, not just the week. A local-first training planner that explains every number."
 ---
 
-{{< hextra/hero-badge link="docs/roadmap/" >}}
-  Proof of concept · running + cycling · offline
+{{< hextra/hero-badge link="download/" >}}
+  Training planner · Windows · macOS · Linux
 {{< /hextra/hero-badge >}}
 
 <div class="hx:mt-6 hx:mb-6">
 {{< hextra/hero-headline >}}
-  Plan your next five years of training,&nbsp;<br class="hx:sm:block hx:hidden" />not just your next race
+  Plan the seasons,&nbsp;<br class="hx:sm:block hx:hidden" />not just the week.
 {{< /hextra/hero-headline >}}
 </div>
 
 <div class="hx:mb-12">
 {{< hextra/hero-subtitle >}}
-  Kinethos turns your Garmin training history and long-term goals into a visual multi-year plan&nbsp;<br class="hx:sm:block hx:hidden" />you can drag, drop and check, from five years down to next Tuesday's intervals.
+  Kinethos lays out your races, blocks and weeks across years, checks every change against named rules&nbsp;<br class="hx:sm:block hx:hidden" />and shows the evidence behind each number. It runs on your computer: no account, no server.
 {{< /hextra/hero-subtitle >}}
 </div>
 
 <div class="hx:mb-6">
-{{< hextra/hero-button text="Read the PR/FAQ" link="prfaq/" >}}
-{{< hextra/hero-button text="Documentation" link="docs/" >}}
+{{< hextra/hero-button text="Download Kinethos" link="download/" >}}
+{{< hextra/hero-button text="How it decides" link="docs/methods/" style="background: transparent; border: 1px solid var(--border); color: inherit;" >}}
 </div>
 
 <div class="hx:mt-6"></div>
@@ -50,7 +50,7 @@ description: "Plan your next five years of training, not just your next race. An
   >}}
   {{< hextra/feature-card
     title="Private by design"
-    subtitle="A desktop app for Linux and macOS. No account, no Kinethos server, no tracking: your data stays on your machine, and the only connection is your own Garmin sync."
+    subtitle="A desktop app for Windows, macOS and Linux. No account, no Kinethos server, no tracking: your data stays on your machine. Plans travel to your coach as files you send."
   >}}
 {{< /hextra/feature-grid >}}
 
@@ -76,6 +76,6 @@ Kinethos is the layer above the training plan: the **plan of plans**. It starts 
 
 ## Status
 
-Kinethos is a **personal proof of concept**, built in public by [Guillaume Boulanger](https://slowfwd.fr/about/) to plan his own road to a sub-3:00 marathon. It runs on Linux and macOS and isn't distributed yet. Follow the [roadmap](docs/roadmap/), read the [PR/FAQ](prfaq/), or see [how it's built](docs/architecture/).
+Kinethos is built in public by [Guillaume Boulanger](https://slowfwd.fr/about/), first to plan his own road to a sub-3:00 marathon, now for the runners he coaches. It's free to [download](download/) for Windows, macOS and Linux, and updates itself. Follow the [roadmap](docs/roadmap/), read the [PR/FAQ](prfaq/), or see [how it's built](docs/architecture/).
 
-Questions, or interested in trying it? **[hello@kinethos-ai.com](mailto:hello@kinethos-ai.com)**
+Questions? **[hello@kinethos-ai.com](mailto:hello@kinethos-ai.com)**

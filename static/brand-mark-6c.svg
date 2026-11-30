@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kinethos">
+  <!-- Secondary mark 6C (D108): the same climbs as weekly volume; for dark backgrounds. -->
+  <path d="M3 49 H61" stroke="#8C9AA6" stroke-width="1.8" stroke-linecap="round"/>
+  <g fill="#56636F"><rect x="5" y="44" width="2.8" height="4"/><rect x="8.8" y="41" width="2.8" height="7"/><rect x="12.6" y="39" width="2.8" height="9"/><rect x="16.4" y="44" width="2.8" height="4"/></g>
+  <g fill="#E6EDF2"><rect x="22" y="42" width="2.8" height="6"/><rect x="25.8" y="38" width="2.8" height="10"/><rect x="29.6" y="34" width="2.8" height="14"/><rect x="33.4" y="32" width="2.8" height="16"/><rect x="37.2" y="42" width="2.8" height="6"/></g>
+  <g fill="#2F8FD0"><rect x="42.5" y="35" width="2.8" height="13"/><rect x="46.3" y="28" width="2.8" height="20"/><rect x="50.1" y="21" width="2.8" height="27"/><rect x="53.9" y="15" width="2.8" height="33"/><rect x="57.7" y="36" width="2.8" height="12"/></g>
+  <g fill="#E9F6FD"><rect x="46.3" y="28" width="2.8" height="3"/><rect x="50.1" y="21" width="2.8" height="4"/><rect x="53.9" y="15" width="2.8" height="5"/></g>
+</svg>
