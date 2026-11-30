@@ -23,7 +23,7 @@ Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds 
 | Long runs of 32 km+ | Fewer than 2 runs of 32 km or more in the 16 weeks before a marathon goal; more such runs went with faster marathons across 85 studies (Doherty et al. 2020). The count also shows in *Goal fit* | Note |
 | Long-term goal | No matching race planned before the goal date | Note |
 | Consistency | Weeks below the goal's minimum, outside recovery/taper/off-season | Warning |
-| Block type fit | Off-season or return-to-run above ~40 km/week, recovery above ~60: the week gets more runs but no structure; one click switches to Aerobic volume (≥ 55 km), Aerobic base, or Run maintenance when flat | Warning |
+| Block type fit | Off-season or return-to-run above ~40 km/week, recovery above ~60: the week gets more runs but no structure; one click switches to Aerobic volume (≥ 55 km), Aerobic base, or Run maintenance when flat (a recovery block is lowered to 60 km instead). Shown in the week view too, for that block's weeks | Warning |
 | Block ramp | A week inside a block more than 10 % (and 5 km) above the biggest of the 3 weeks before it | Note |
 | No cutback | A base, volume, build, speed or threshold block of 6+ weeks that ramps up without a cutback; one click adds one every 4th week at 80 % | Note |
 

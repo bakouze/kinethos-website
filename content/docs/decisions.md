@@ -169,6 +169,7 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D102 ✅ | Long runs of 32 km+ counted before a marathon; the intensity split named pyramidal or polarized against what the block calls for | The two follow-ups of the audit |
 | D103 ✅ | Marathon builds plan 2–4 key 32 km long runs with a gradual build-up; the long run may reach 40 % of the week in a build | A fixed 30 % share left about one 32 km run before the race |
 | D104 ✅ | Long runs planned by distance with time as the ceiling; 3-hour key runs for slower runners | No study compares the two; published plans use distance and converge on 30–32 km |
+| D105 ✅ | The library's recovery block stays within the recovery limit; a week shows its block's plan checks | A recovery block at 66 km/week was flagged in the plan but not in its weeks |
 
 ## Ways of working
 
