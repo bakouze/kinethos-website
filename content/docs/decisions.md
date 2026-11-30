@@ -163,6 +163,7 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D96 ✅ | The km strip split into easy, moderate and hard: done weeks from heart-rate zones, planned weeks from paces | See whether the weeks you ran matched the intensity the plan asked for |
 | D97 ✅ | Personal heart-rate zones from your 30′ tests (Friel's threshold zones), max heart rate measured, each run scored against the test before it | Watch defaults guess from max heart rate; your tests measure |
 | D98 ✅ | Time spent in each zone over 4, 12 or 26 weeks; the menu stays in view | Asked for while using it |
+| D99 ✅ | Season forecast: what each block trains, and a wide range per quality to race day, scored by tests | Research gives the direction; for a trained runner the size is an estimate, so it's shown as a range |
 
 ## Ways of working
 

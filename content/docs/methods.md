@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 57 methods, 33 sources (10 A, 22 B, 19 C, 6 definitions).
+In total: 59 methods, 41 sources (10 A, 23 B, 20 C, 6 definitions).
 
 ## Shape & race
 
@@ -98,6 +98,8 @@ In total: 57 methods, 33 sources (10 A, 22 B, 19 C, 6 definitions).
 
 | Method | Evidence | What it is | Sources |
 |---|---|---|---|
+| **What each block trains** | **B** · Published model or practice | Whether each block develops, maintains or lets fade five qualities (VO2max, speed & economy, threshold, durability, endurance), from its planned sessions. | [Milanović et al. 2015](#src-milanovic2015), [Londeree 1997](#src-londeree1997), [Balsalobre-Fernández et al. 2016](#src-balsalobre2016), [Mujika & Padilla 2000 (I)](#src-mujika2000a), [Mujika & Padilla 2000 (II)](#src-mujika2000b), [Barnes & Kilding 2015](#src-barnes2015) *(context)*, [Maunder et al. 2021](#src-maunder2021) *(context)*, [Tanda 2011](#src-tanda2011) *(context)* |
+| **Season forecast** | **C** · Kinethos heuristic | A range for each quality from today to the season's goal race, as % of the level the goal needs, chained block by block and checked against your tests. | [Milanović et al. 2015](#src-milanovic2015) *(context)*, [Bacon et al. 2013](#src-bacon2013) *(context)*, [Londeree 1997](#src-londeree1997) *(context)*, [Mujika & Padilla 2000 (II)](#src-mujika2000b) *(context)*, [Rosenblat et al. 2019](#src-rosenblat2019) *(context)* |
 | **Weekly volume jump** | **A** · Research | Notes a planned week more than 15 % (and 5 km) above the biggest of the 3 weeks before it. | [Frandsen et al. 2025](#src-frandsen2025), [Nielsen et al. 2014](#src-nielsen2014) *(context)* |
 | **Taper** | **A** · Research | A taper should end on the race and cut volume by roughly 35–70 % from the peak. | [Bosquet et al. 2007](#src-bosquet2007) |
 | **Recovery after a race** | **C** · Kinethos heuristic | An A race or a marathon should be followed by a recovery block (2 weeks after a marathon). | – |
@@ -117,6 +119,12 @@ In total: 57 methods, 33 sources (10 A, 22 B, 19 C, 6 definitions).
 
 ## Sources
 
+- <a id="src-bacon2013"></a>Bacon AP, Carter RE, Ogle EA, Joyner MJ. VO2max trainability and high intensity interval training in humans: a meta-analysis. PLoS ONE. 2013;8(9):e73182. [doi:10.1371/journal.pone.0073182](https://doi.org/10.1371/journal.pone.0073182) · checked 2026-11-30.  
+  *37 studies, 334 untrained to recreationally active adults, 6–13 weeks of intervals: VO2max +0.51 L/min (95 % CI 0.43–0.60), ~0.8–0.9 L/min with longer intervals.*
+- <a id="src-balsalobre2016"></a>Balsalobre-Fernández C, Santos-Concejero J, Grivas GV. Effects of strength training on running economy in highly trained runners: a systematic review with meta-analysis of controlled trials. J Strength Cond Res. 2016;30(8):2361–2368. [doi:10.1519/JSC.0000000000001316](https://doi.org/10.1519/JSC.0000000000001316) · checked 2026-11-30.  
+  *Strength and plyometric training 2–3×/week for 8–12 weeks: large improvement in running economy in highly trained runners (SMD −1.42, 95 % CI −2.23 to −0.60).*
+- <a id="src-barnes2015"></a>Barnes KR, Kilding AE. Strategies to improve running economy. Sports Med. 2015;45(1):37–56. [doi:10.1007/s40279-014-0246-y](https://doi.org/10.1007/s40279-014-0246-y) · checked 2026-11-30.  
+  *Running economy improves with endurance training (history and volume), uphill and level high-intensity intervals, and short-term resistance and plyometric training.*
 - <a id="src-bosquet2007"></a>Bosquet L, Montpetit J, Arvisais D, Mujika I. Effects of tapering on performance: a meta-analysis. Med Sci Sports Exerc. 2007;39(8):1358–1365. [doi:10.1249/mss.0b013e31806010e0](https://doi.org/10.1249/mss.0b013e31806010e0) · checked 2026-11-30.  
   *Meta-analysis of 27 studies: the best taper lasts about 2 weeks and cuts volume by 41–60 % exponentially, keeping intensity and frequency.*
 - <a id="src-buchheit2014"></a>Buchheit M. Monitoring training status with HR measures: do all roads lead to Rome? Front Physiol. 2014;5:73. [doi:10.3389/fphys.2014.00073](https://doi.org/10.3389/fphys.2014.00073) · checked 2026-11-30.  
@@ -147,16 +155,26 @@ In total: 57 methods, 33 sources (10 A, 22 B, 19 C, 6 definitions).
   *The ACWR is not a valid causal factor for injury; as a ratio it adds noise and statistical artefacts.*
 - <a id="src-jones2024"></a>Jones AM. The fourth dimension: physiological resilience as an independent determinant of endurance exercise performance. J Physiol. 2024;602(17):4113–4128. [doi:10.1113/JP284205](https://doi.org/10.1113/JP284205) · checked 2026-11-30.  
   *Resilience (durability) as a fourth determinant of endurance performance beside VO2max, threshold and economy.*
+- <a id="src-londeree1997"></a>Londeree BR. Effect of training on lactate/ventilatory thresholds: a meta-analysis. Med Sci Sports Exerc. 1997;29(6):837–843. [doi:10.1097/00005768-199706000-00016](https://doi.org/10.1097/00005768-199706000-00016) · checked 2026-11-30.  
+  *Thresholds rise much more in sedentary (ES 2.32) than conditioned subjects (ES 0.63, non-significant); conditioned subjects tend to respond better to high-intensity training (ES 1.1 vs 0.4); detraining lowers thresholds.*
 - <a id="src-maunder2021"></a>Maunder E, Seiler S, Mildenhall MJ, Kilding AE, Plews DJ. The importance of 'durability' in the physiological profiling of endurance athletes. Sports Med. 2021;51(8):1619–1628. [doi:10.1007/s40279-021-01459-0](https://doi.org/10.1007/s40279-021-01459-0) · checked 2026-11-30.  
   *Durability: when and how much physiology deteriorates during prolonged exercise, missed by testing rested athletes.*
 - <a id="src-mcgehee2005"></a>McGehee JC, Tanner CJ, Houmard JA. A comparison of methods for estimating the lactate threshold. J Strength Cond Res. 2005;19(3):553. [doi:10.1519/15444.1](https://doi.org/10.1519/15444.1) · checked 2026-11-30.  
   *Running velocity and HR at lactate threshold estimated from a 30′ time trial did not differ significantly from the laboratory criterion.*
+- <a id="src-milanovic2015"></a>Milanović Z, Sporiš G, Weston M. Effectiveness of high-intensity interval training (HIT) and continuous endurance training for VO2max improvements: a systematic review and meta-analysis of controlled trials. Sports Med. 2015;45(10):1469–1481. [doi:10.1007/s40279-015-0365-0](https://doi.org/10.1007/s40279-015-0365-0) · checked 2026-11-30.  
+  *28 studies, 723 adults (baseline VO2max 40.8 mL/kg/min): endurance training +4.9 and HIT +5.5 mL/kg/min vs controls; HIT +1.2 over endurance training; larger gains with lower baseline fitness and longer programmes.*
+- <a id="src-mujika2000a"></a>Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part I: short term insufficient training stimulus. Sports Med. 2000;30(2):79–87. [doi:10.2165/00007256-200030020-00002](https://doi.org/10.2165/00007256-200030020-00002) · checked 2026-11-30.  
+  *Under 4 weeks of insufficient stimulus: rapid decline in VO2max and blood volume in highly trained athletes; lactate threshold lowered; milder in recently trained people.*
+- <a id="src-mujika2000b"></a>Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part II: long term insufficient training stimulus. Sports Med. 2000;30(3):145–154. [doi:10.2165/00007256-200030030-00001](https://doi.org/10.2165/00007256-200030030-00001) · checked 2026-11-30.  
+  *Over 4 weeks: VO2max declines markedly but stays above untrained; recently acquired gains are lost. Reduced training maintains adaptations if intensity is kept and frequency cut only moderately; volume can be cut markedly.*
 - <a id="src-nielsen2014"></a>Nielsen RØ, Parner ET, Nohr EA, Sørensen H, Lind M, Rasmussen S. Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury. J Orthop Sports Phys Ther. 2014;44(10):739–747. [doi:10.2519/jospt.2014.5164](https://doi.org/10.2519/jospt.2014.5164) · checked 2026-11-30.  
   *Novice runners who progressed weekly distance by more than 30 % had more of some injury types.*
 - <a id="src-plews2013"></a>Plews DJ, Laursen PB, Stanley J, Kilding AE, Buchheit M. Training adaptation and heart rate variability in elite endurance athletes: opening the door to effective monitoring. Sports Med. 2013;43(9):773–781. [doi:10.1007/s40279-013-0071-8](https://doi.org/10.1007/s40279-013-0071-8) · checked 2026-11-30.  
   *HRV is best read as a rolling 7-day average against the athlete's own baseline, not as single readings.*
 - <a id="src-riegel1981"></a>Riegel PS. Athletic records and human endurance. American Scientist. 1981;69(3):285–290. [www.jstor.org/stable/27850427](https://www.jstor.org/stable/27850427) · checked 2026-11-30.  
   *Time grows as a power of distance (t = a·d^b) between about 3.5 and 230 minutes, fitted on world records. 1.06 is the commonly used running exponent; it tends to be optimistic over the marathon for less-trained runners.*
+- <a id="src-rosenblat2019"></a>Rosenblat MA, Perrotta AS, Vicenzino B. Polarized vs. threshold training intensity distribution on endurance sport performance: a systematic review and meta-analysis of randomized controlled trials. J Strength Cond Res. 2019;33(12):3491–3500. [doi:10.1519/JSC.0000000000002618](https://doi.org/10.1519/JSC.0000000000002618) · checked 2026-11-30.  
+  *In trained endurance athletes, polarized training improved time-trial performance more than threshold-heavy training (ES −0.66, 95 % CI −1.17 to −0.15; 3 small studies).*
 - <a id="src-runalyzeshape"></a>RUNALYZE. Glossary: Marathon shape. [runalyze.com/glossary/marathon-shape](https://runalyze.com/glossary/marathon-shape) · checked 2026-11-30.  
   *Marathon shape corrects over-optimistic long-distance predictions. RUNALYZE says it is not scientifically based, but an aid.*
 - <a id="src-runalyzevo2"></a>RUNALYZE. Help: Effective VO2max. [runalyze.com/help/article/vo2max](https://runalyze.com/help/article/vo2max) · checked 2026-11-30.  

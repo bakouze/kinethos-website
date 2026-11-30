@@ -23,6 +23,7 @@ The proof of concept was planned as four weeks of ~10 hours, starting late Novem
 | **3 · Readiness & limiters** | Effective VDOT and marathon shape, three marathon predictions, cycling credit, training profile with limiter, recovery trends | 🔄 Shape analysis done · diagnostic sessions next |
 | **3a · Methods & research** | Every number, prediction and check opens a card: formula with your values, evidence level (research, published model, Kinethos heuristic), verified sources; a Methods page lists them all | ✅ Done |
 | **3b · Personal heart-rate zones** | Zones from your own 30′ tests (threshold heart rate) instead of watch defaults; time in zones from the activity files; an easy-run check; a heart-rate guide next to every planned pace | ✅ Done |
+| **3c · Season forecast** | The blocks to your goal race, what each does to VO2max, speed, threshold, durability and endurance, and a range for each to race day, checked against your tests | ✅ Done |
 | **4 · AI assistant** | An opt-in assistant that proposes plan changes you review as a diff (with the checks re-run) before anything is applied | Planned |
 | **5 · Web app** | A hosted version with accounts, for friends to try | Planned |
 
