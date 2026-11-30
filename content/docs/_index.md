@@ -9,6 +9,7 @@ Kinethos is a **local-first desktop app for macro training planning**: it turns 
   {{< card link="getting-started/" title="Getting started" subtitle="Install, import, first plan" >}}
   {{< card link="features/" title="Features" subtitle="Where I stand · Macro plan · Season · Week · Fitness · Garmin" >}}
   {{< card link="training-model/" title="Training model" subtitle="Load, fitness, VDOT paces, weekly patterns" >}}
+  {{< card link="methods/" title="Methods & research" subtitle="Every number and check, its evidence level and verified sources" >}}
   {{< card link="checks/" title="Checks" subtitle="Every rule and threshold, and why" >}}
   {{< card link="architecture/" title="Architecture" subtitle="Tauri, TypeScript, Rust, SQLite; tests" >}}
   {{< card link="decisions/" title="Decision log" subtitle="Every product and design decision, with its reasoning" >}}

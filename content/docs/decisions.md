@@ -142,6 +142,17 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D84 ✅ | Tanda (2011) as the headline; VDOT and Runalyze shown as "speed" and "endurance" | Closest to the author's real marathon level |
 | D85 ✅ | Profile: speed, threshold (30–60′), holding the pace, endurance; limiter first | Point training at the weakest area |
 | D86 ✅ | Cycling credited in weekly volume (3:1, commutes 6:1), side by side; readiness over the current marathon block | Research: aerobic gains transfer, running durability doesn't |
+| D88 ✅ | Target race pace: target, speed limit, cautious; a pacing plan | One number to race on, with its margins |
+
+## Methods & research
+
+| ID | Decision | Why |
+|---|---|---|
+| D89 ✅ | Every number backed by research you can find in the app (Phase 3a) | Explainable by design, as on Runalyze |
+| D90 ✅ | Method cards with evidence levels (A research · B published model · C Kinethos heuristic · definition); sources verified, never cited from memory | Honest about what's proven and what's a rule of thumb |
+| D91 ✅ | Click a number for a side panel; a Methods page lists everything | Out of the way, easy to find |
+| D92 ✅ | Source links open in your browser, only on click | The app itself still only talks to Garmin |
+| D93 ✅ | From the source check: ACWR shown as a note, Tanda's fitted range flagged, Daniels' 110′ limit on marathon-pace sessions | The sources said so |
 
 ## Ways of working
 

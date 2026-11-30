@@ -3,6 +3,8 @@ title: Training model
 weight: 3
 ---
 
+Each method below has a card in the app with its evidence level and verified sources: see [Methods & research](../methods/).
+
 The numbers behind every view. All of it is plain, tested code, with no black box.
 
 ## Training load
@@ -31,7 +33,7 @@ Ideas from [RUNALYZE](https://runalyze.com) (its open-source code) and published
   - A marathon at VDOT *V* needs about *V*^1.135 km a week and long runs of 12·ln(*V*/4) km.
   - Shape = ⅔ weekly volume (over the current marathon block, at least 8 weeks) + ⅓ long runs over 13 km in the last 70 days, recent ones weighted more. 100 % = ready.
 - **Predictions**:
-  - **Tanda (2011)**: marathon pace (s/km) = 17.1 + 140·e^(−0.0053·K) + 0.55·P, from weekly km *K* and average pace *P* over 8 weeks.
+  - **Tanda (2011)**: marathon pace (s/km) = 17.1 + 140·e^(−0.0053·K) + 0.55·P, from weekly km *K* and average pace *P* over 8 weeks. Fitted on 2:47–3:36 marathons; outside that range the app adds a caution note.
   - **VDOT alone** (speed).
   - **VDOT × a marathon-shape factor** (endurance): a race of *d* km needs about *d*^1.23 % shape.
 - **Cycling**: credited in weekly volume only, at 3 km per running km (2:1 above 30 km/h; commutes 6:1), shown next to the running-only figures. Research (Tanaka 1994 and substitution studies) finds aerobic gains transfer between cycling and running, but running economy and leg durability don't, so long runs stay running-only.

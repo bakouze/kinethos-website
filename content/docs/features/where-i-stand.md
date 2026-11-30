@@ -5,6 +5,8 @@ weight: 1
 
 The starting page answers one question: *how fit am I, and how far am I from my goal?* It has five sections, with a bar at the top to jump between them.
 
+Every number with a dotted underline opens a side panel explaining it: the formula with your own values, how it's computed, its limits, its evidence level and its sources (see [Methods & research](../../methods/)).
+
 ![Shape & race: three marathon predictions, the effective-VDOT trend and marathon shape](/images/shape-and-race.jpg)
 
 ## Readiness

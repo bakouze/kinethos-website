@@ -3,6 +3,8 @@ title: Checks
 weight: 4
 ---
 
+Every check in the app ends with a *Why* line naming its rule and how strong its evidence is; the sources are on [Methods & research](../methods/).
+
 Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds are widely used rules of thumb, not prescriptions, and are labelled as such in the app. Findings can be ignored.
 
 ## Macro plan
@@ -29,10 +31,10 @@ Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds 
 | Long-run share | Long run above 33 % of the week's running (weeks ≥ 30 km) | Note, warning above 40 % |
 | No rest day | A run, gym or training ride every day (commutes don't count) | Warning |
 | Load before a key run | Gym, or a ride ≥ 60 km / 2.5 h, the day before a key run | Warning |
-| Load spike | ACWR above 1.5 on any day; days within 7 days after a race are excluded | Warning |
+| Load spike | ACWR above 1.5 on any day; days within 7 days after a race are excluded. Information only: the ACWR is contested (Impellizzeri et al. 2020) and week-to-week change showed no injury link in runners (Frandsen et al. 2025) | Note |
 | Edited volume | Your edits change the week's running by more than 10 % | Note |
 | Single-run spike | A run > 10 % longer than the longest run of the previous 30 days (planned or actual, races excluded). In 5,200 runners this raised the injury rate 1.5–2.3× (Frandsen et al. 2025, *BJSM*) | Warning |
-| Quality caps | Work at one intensity in one session above Daniels' caps for the week (T 10 %, I 8 % or 10 km, R 5 % or 8 km, M 20 % or 29 km); race weeks skipped | Note, warning above 125 % |
+| Quality caps | Work at one intensity in one session above Daniels' caps for the week (T 10 %, I 8 % or 10 km, R 5 % or 8 km, M 20 %, 29 km or 110 minutes); race weeks skipped | Note, warning above 125 % |
 | Long-run duration | Long run over its block's time limit (90′–180′ by distance; 180′ in a marathon build, else 150′) | Note |
 
 ## Season
