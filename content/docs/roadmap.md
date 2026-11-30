@@ -3,6 +3,8 @@ title: Roadmap
 weight: 7
 ---
 
+For where each phase stands today and what is left in it, see **[Project status](../project-status/)**.
+
 The proof of concept was planned as four weeks of ~10 hours, starting late November 2026.
 
 | | Scope | Status |

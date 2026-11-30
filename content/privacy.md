@@ -30,7 +30,7 @@ Kinethos shows Garmin data with a "Garmin Connect" credit, as Garmin's developer
 
 ## 3. App updates
 
-When Kinethos starts (you can turn this off in Settings → Updates) or when you click **Check now**, it downloads one small public file, `kinethos-ai.com/releases/latest.json`, to see whether a newer version exists. Nothing about you or your data is sent: it is a plain download, like opening a web page. Like any website, the server sees your IP address in its standard access logs. An update is only downloaded and installed when you click **Install**, and only if it carries the Kinethos signature.
+When Kinethos starts (you can turn this off in Settings → Updates) or when you click **Check now**, it downloads one small public file, `kinethos-training.com/releases/latest.json` (installs from before December 2026 use the same file on kinethos-ai.com), to see whether a newer version exists. Nothing about you or your data is sent: it is a plain download, like opening a web page. Like any website, the server sees your IP address in its standard access logs. An update is only downloaded and installed when you click **Install**, and only if it carries the Kinethos signature.
 
 ## 4. Strava and other files
 

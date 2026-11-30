@@ -1,6 +1,6 @@
 ---
 title: Brand
-weight: 8
+weight: 9
 ---
 
 How Kinethos looks, and why. The values live in one file in the app's code (`brand/tokens.json`), which generates both the app's styles and this website's.
