@@ -7,6 +7,10 @@ Every week of the plan becomes concrete sessions you can see, move and edit.
 
 ![A week where the long run was moved next to intervals: the check explains why and offers a one-click fix](/images/week-check.jpg)
 
+## This week in the plan
+
+The week opens with its context: the running block and week number, the block's purpose, and the weeks left to the next race. A strip of running km shows where the week sits in the build, each bar split into easy, moderate and hard time (what you did, from heart-rate zones, for past weeks; what the plan asks, from paces, for the weeks ahead), and a seven-day chart shows each day's minutes by what they train. Alongside, **what it trains**: running minutes for aerobic endurance, race pace, threshold, and VO2max & speed, each with what it develops (Jack Daniels' purposes of each pace), plus the share that's easy. It shows the stimulus, not a forecast of fitness gained.
+
 ## Generated sessions
 
 The week's planned km is split across days by the block's **weekly pattern**. The default marathon-build week: Mon rest · Tue intervals · Wed easy · Thu threshold or marathon pace (alternating) · Fri easy + strides · Sat easy · **Sun long run**. Recovery and base blocks use 4–5 runs. On top:
@@ -21,11 +25,15 @@ Easy days absorb rounding, so the week always adds up to the block's planned km.
 
 Each run has steps (warm-up, repeats of work and recovery, cool-down) with a pace from your current fitness. The library progresses across a block: intervals 5→8 × 1 km, threshold 3→5 × 2 km, marathon pace 8→16 km, long runs with a marathon-pace finish every other build week.
 
-![Editing a structured session: steps, repeats and paces](/images/session-editor.jpg)
+## Session detail
+
+**Click** a session to see it before changing anything: distance, duration, planned load, the **quality** it holds (time and distance faster than easy pace), and a **workout profile**: one bar per step, as wide as the step lasts (or as long as it runs, with the *Distance* toggle) and as tall as its target speed, with the key paces written on top. Reps, recoveries and where the hard part sits read at a glance; hover a bar for its pace, distance and time. The step list underneath gives the exact paces from your current fitness.
 
 ## Editing
 
-**Drag** a session to another day, **click** it to edit its steps, title or distance, **+ Add** a session to any day, **Reset** a session or the whole week. Changes apply to that week only; untouched weeks keep following the plan.
+**Drag** a session to another day, open it and click **Edit** to change its steps, title or distance (*Cancel* goes back without saving), **+ Add** a session to any day, **Reset** a session or the whole week. Changes apply to that week only; untouched weeks keep following the plan.
+
+![Editing a structured session: steps, repeats and paces](/images/session-editor.jpg)
 
 ## Week checks
 

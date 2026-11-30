@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 47 methods, 29 sources (10 A, 19 B, 14 C, 4 definitions).
+In total: 51 methods, 30 sources (10 A, 20 B, 16 C, 5 definitions).
 
 ## Shape & race
 
@@ -82,6 +82,10 @@ In total: 47 methods, 29 sources (10 A, 19 B, 14 C, 4 definitions).
 | **Long-run duration** | **B** · Published model or practice | Long runs beyond 150 minutes (about 3 h in a marathon build) add fatigue faster than fitness. | [Daniels' Running Formula](#src-danielsformula) |
 | **Long-run share of the week** | **C** · Kinethos heuristic | Notes a long run above a third of the week's running; warns above 40 %. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
 | **Hard and easy days** | **B** · Published model or practice | Hard sessions on consecutive days, a gym session or long ride the day before a key run, or a week without a rest day. | [Seiler 2010](#src-seiler2010) |
+| **Planned session load** | **C** · Kinethos heuristic | The load a planned session is expected to add, on the same scale as the activities' training load, so plan and actual can share one chart. | [Strava: Relative Effort](#src-stravare) *(context)* |
+| **Workout profile** | Definition | A planned session drawn step by step: each bar's width is the step's time (or distance) and its height the target speed, so faster steps stand taller. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
+| **What the week trains** | **B** · Published model or practice | The week's running minutes grouped by the quality each pace develops, where the week sits in its block, and how much of it is easy. | [Daniels' Running Formula](#src-danielsformula), [Seiler 2010](#src-seiler2010) *(context)* |
+| **Intensity mix, week by week** | **C** · Kinethos heuristic | How each week's running time splits into easy, moderate and hard: what you did in past weeks, what the plan asks from this week on. | [Seiler 2010](#src-seiler2010) *(context)*, [Garmin: Heart rate zones](#src-garminhrzones) *(context)* |
 | **Edited volume** | Definition | How much your edits added to or removed from the generated week. | – |
 
 ## Plan checks
@@ -118,13 +122,15 @@ In total: 47 methods, 29 sources (10 A, 19 B, 14 C, 4 definitions).
 - <a id="src-danielsgilbert1979"></a>Daniels J, Gilbert J. Oxygen Power: Performance Tables for Distance Runners. Self-published; 1979. Self-published and out of print. Its two equations are reproduced in RUNALYZE's source (DanielsGilbertFormula.php). · checked 2026-11-30.  
   *The oxygen cost of running at a speed, and the fraction of VO2max sustainable for a duration. Their ratio is VDOT.*
 - <a id="src-danielsformula"></a>Daniels J. Daniels' Running Formula. 4th ed. Champaign, IL: Human Kinetics; 2022. [us.humankinetics.com/products/daniels-running-formula-4th-edition](https://us.humankinetics.com/products/daniels-running-formula-4th-edition) · ISBN 978-1-7182-0366-2 · checked 2026-11-30.  
-  *VDOT and training paces; four training phases; per-session limits: T ≤ 10 % of the week; I ≤ 8 % or 10 km; R ≤ 5 % or 8 km; M ≤ 20 %, 29 km or 110 minutes; long runs ≤ 150 minutes.*
+  *VDOT and training paces; what each intensity is for (E: base and injury resistance; M: race pace; T: threshold, lactate clearance; I: VO2max; R: speed and economy); four training phases; per-session limits: T ≤ 10 % of the week; I ≤ 8 % or 10 km; R ≤ 5 % or 8 km; M ≤ 20 %, 29 km or 110 minutes; long runs ≤ 150 minutes.*
 - <a id="src-frieldecoupling"></a>Friel J. Aerobic endurance and decoupling. TrainingPeaks. [www.trainingpeaks.com/learn/articles/aerobic-endurance-and-decoupling/](https://www.trainingpeaks.com/learn/articles/aerobic-endurance-and-decoupling/) · checked 2026-11-30.  
   *Pace-to-heart-rate decoupling between the halves of a steady session; under 5 % means sound aerobic endurance at that intensity.*
 - <a id="src-gabbett2016"></a>Gabbett TJ. The training–injury prevention paradox: should athletes be training smarter and harder? Br J Sports Med. 2016;50(5):273–280. [doi:10.1136/bjsports-2015-095788](https://doi.org/10.1136/bjsports-2015-095788) · checked 2026-11-30.  
   *Acute:chronic workload ratio; spikes above about 1.5 were linked with injury in team sports.*
 - <a id="src-garminbodybattery"></a>Garmin. Body Battery. [www.garmin.com/en-US/blog/?p=28160](https://www.garmin.com/en-US/blog/?p=28160) · checked 2026-11-30.  
   *A 0–100 energy estimate from HRV, stress, sleep and activity (Firstbeat). No public method paper.*
+- <a id="src-garminhrzones"></a>Garmin. Owner's manual (Forerunner 945): About Heart Rate Zones. [www8.garmin.com/manuals-apac/webhelp/forerunner945/EN-SG/GUID-6CC225C9-01C6-4B58-A40D-6B1A80091092-1111.html](https://www8.garmin.com/manuals-apac/webhelp/forerunner945/EN-SG/GUID-6CC225C9-01C6-4B58-A40D-6B1A80091092-1111.html) · checked 2026-11-30.  
+  *Default zones are set as a percentage of maximum heart rate: Z1 50–60 %, Z2 60–70 %, Z3 70–80 %, Z4 80–90 %, Z5 90–100 %; the user can change them.*
 - <a id="src-garminload"></a>Garmin. Owner's manual: Acute Load. [www8.garmin.com/manuals-apac/webhelp/forerunner970/EN-SG/GUID-5EC24965-C82C-4FEA-8647-313C08B6F7C7-6714.html](https://www8.garmin.com/manuals-apac/webhelp/forerunner970/EN-SG/GUID-5EC24965-C82C-4FEA-8647-313C08B6F7C7-6714.html) · checked 2026-11-30.  
   *Training load per activity from EPOC estimated from heart rate (Firstbeat). Not independently validated.*
 - <a id="src-garminhrv"></a>Garmin. Owner's manual: Heart Rate Variability Status. [www8.garmin.com/manuals/webhelp/GUID-607F08F6-33FC-40BF-9727-84E54043D82D/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html](https://www8.garmin.com/manuals/webhelp/GUID-607F08F6-33FC-40BF-9727-84E54043D82D/EN-US/GUID-9282196F-D969-404D-B678-F48A13D8D0CB.html) · checked 2026-11-30.  
