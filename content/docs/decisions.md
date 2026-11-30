@@ -170,6 +170,7 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D103 ✅ | Marathon builds plan 2–4 key 32 km long runs with a gradual build-up; the long run may reach 40 % of the week in a build | A fixed 30 % share left about one 32 km run before the race |
 | D104 ✅ | Long runs planned by distance with time as the ceiling; 3-hour key runs for slower runners | No study compares the two; published plans use distance and converge on 30–32 km |
 | D105 ✅ | The library's recovery block stays within the recovery limit; a week shows its block's plan checks | A recovery block at 66 km/week was flagged in the plan but not in its weeks |
+| D106 📋 | Next phases: a friends edition (own app, shared plan files, Windows), more watches (files first, then Polar and Coros; Apple Watch through files), and a coaching platform in the long term | To support athletes the author coaches, whatever watch they wear |
 
 ## Ways of working
 
