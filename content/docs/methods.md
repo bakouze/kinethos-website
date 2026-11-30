@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 59 methods, 41 sources (10 A, 23 B, 20 C, 6 definitions).
+In total: 61 methods, 41 sources (10 A, 23 B, 22 C, 6 definitions).
 
 ## Shape & race
 
@@ -92,6 +92,7 @@ In total: 59 methods, 41 sources (10 A, 23 B, 20 C, 6 definitions).
 | **Workout profile** | Definition | A planned session drawn step by step: each bar's width is the step's time (or distance) and its height the target speed, so faster steps stand taller. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
 | **What the week trains** | **B** · Published model or practice | The week's running minutes grouped by the quality each pace develops, where the week sits in its block, and how much of it is easy. | [Daniels' Running Formula](#src-danielsformula), [Seiler 2010](#src-seiler2010) *(context)* |
 | **Intensity mix, week by week** | **C** · Kinethos heuristic | How each week's running time splits into easy, moderate and hard: what you did in past weeks, what the plan asks from this week on. | [Seiler 2010](#src-seiler2010) *(context)*, [Treff et al. 2019](#src-treff2019) *(context)*, [Friel: Setting zones](#src-frielzones) *(context)*, [Garmin: Heart rate zones](#src-garminhrzones) *(context)* |
+| **Runs per week** | **C** · Kinethos heuristic | How many runs a week gets: your choice on the block, or from its volume so that no easy run gets too long. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
 | **Edited volume** | Definition | How much your edits added to or removed from the generated week. | – |
 
 ## Plan checks
@@ -100,6 +101,7 @@ In total: 59 methods, 41 sources (10 A, 23 B, 20 C, 6 definitions).
 |---|---|---|---|
 | **What each block trains** | **B** · Published model or practice | Whether each block develops, maintains or lets fade five qualities (VO2max, speed & economy, threshold, durability, endurance), from its planned sessions. | [Milanović et al. 2015](#src-milanovic2015), [Londeree 1997](#src-londeree1997), [Balsalobre-Fernández et al. 2016](#src-balsalobre2016), [Mujika & Padilla 2000 (I)](#src-mujika2000a), [Mujika & Padilla 2000 (II)](#src-mujika2000b), [Barnes & Kilding 2015](#src-barnes2015) *(context)*, [Maunder et al. 2021](#src-maunder2021) *(context)*, [Tanda 2011](#src-tanda2011) *(context)* |
 | **Season forecast** | **C** · Kinethos heuristic | A range for each quality from today to the season's goal race, as % of the level the goal needs, chained block by block and checked against your tests. | [Milanović et al. 2015](#src-milanovic2015) *(context)*, [Bacon et al. 2013](#src-bacon2013) *(context)*, [Londeree 1997](#src-londeree1997) *(context)*, [Mujika & Padilla 2000 (II)](#src-mujika2000b) *(context)*, [Rosenblat et al. 2019](#src-rosenblat2019) *(context)* |
+| **Block settings vs type** | **C** · Kinethos heuristic | Flags a block whose volume doesn't fit its type, a big step up inside a block, and a long building block without a cutback, each with a one-click fix. | [Nielsen et al. 2014](#src-nielsen2014) *(context)*, [Frandsen et al. 2025](#src-frandsen2025) *(context)* |
 | **Weekly volume jump** | **A** · Research | Notes a planned week more than 15 % (and 5 km) above the biggest of the 3 weeks before it. | [Frandsen et al. 2025](#src-frandsen2025), [Nielsen et al. 2014](#src-nielsen2014) *(context)* |
 | **Taper** | **A** · Research | A taper should end on the race and cut volume by roughly 35–70 % from the peak. | [Bosquet et al. 2007](#src-bosquet2007) |
 | **Recovery after a race** | **C** · Kinethos heuristic | An A race or a marathon should be followed by a recovery block (2 weeks after a marathon). | – |

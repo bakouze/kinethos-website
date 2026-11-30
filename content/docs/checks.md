@@ -22,6 +22,9 @@ Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds 
 | Goal fit | Peak km in the 16 weeks before a marathon vs a typical peak: 2:45 → 110 · 2:50 → 100 · 3:00 → 90 · 3:10 → 80 · 3:20 → 70 · 3:40 → 60 · else 50 km/week | Warning if below, note if it fits |
 | Long-term goal | No matching race planned before the goal date | Note |
 | Consistency | Weeks below the goal's minimum, outside recovery/taper/off-season | Warning |
+| Block type fit | Off-season or return-to-run above ~40 km/week, recovery above ~60: the week gets more runs but no structure; one click switches to Aerobic volume (≥ 55 km), Aerobic base, or Run maintenance when flat | Warning |
+| Block ramp | A week inside a block more than 10 % (and 5 km) above the biggest of the 3 weeks before it | Note |
+| No cutback | A base, volume, build, speed or threshold block of 6+ weeks that ramps up without a cutback; one click adds one every 4th week at 80 % | Note |
 
 ## Week
 

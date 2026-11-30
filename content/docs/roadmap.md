@@ -19,6 +19,7 @@ The proof of concept was planned as four weeks of ~10 hours, starting late Novem
 | Phase | Scope | Status |
 |---|---|---|
 | **1 · Plan library** | Research-based plans for 5K → marathon, 10–24 weeks, all levels; fit to a race or drag onto the timeline; new checks (single-run spike, quality caps, taper depth) | ✅ Done |
+| **1b · Smarter blocks** | Weeks that follow each block's volume, checks when a block's settings don't fit its type (with one-click fixes), library defaults and a typical-week preview in the editor, replace a block from the library | ✅ Done |
 | **2 · Garmin sync** | Activities, activity files and health data (HRV, sleep, resting HR, Body Battery) through Garmin's Personal API; attribution; privacy policy | ✅ Done · workouts to the watch wait for the Training API |
 | **3 · Readiness & limiters** | Effective VDOT and marathon shape, three marathon predictions, cycling credit, training profile with limiter, recovery trends | 🔄 Shape analysis done · diagnostic sessions next |
 | **3a · Methods & research** | Every number, prediction and check opens a card: formula with your values, evidence level (research, published model, Kinethos heuristic), verified sources; a Methods page lists them all | ✅ Done |
