@@ -48,6 +48,10 @@ enableGitInfo = true
 
 [menu]
   [[menu.main]]
+    name = "Download"
+    pageRef = "/download"
+    weight = 0
+  [[menu.main]]
     name = "PR/FAQ"
     pageRef = "/prfaq"
     weight = 1

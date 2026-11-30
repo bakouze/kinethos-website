@@ -49,7 +49,7 @@ jobs:
           aws-region: ${{ env.AWS_REGION }}
 
       - name: Sync to S3
-        run: aws s3 sync public/ "s3://${S3_BUCKET}" --delete
+        run: aws s3 sync public/ "s3://${S3_BUCKET}" --delete --exclude "releases/*" # app installers, published by the app repo's release workflow
 
       - name: Invalidate CloudFront cache
         run: |

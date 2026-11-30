@@ -3,33 +3,11 @@ title: Getting started
 weight: 1
 ---
 
-{{< callout type="warning" >}}
-Kinethos is a **personal proof of concept** and isn't publicly distributed yet. This page describes how it's installed and used today; public builds may come later. Interested? [hello@kinethos-ai.com](mailto:hello@kinethos-ai.com)
-{{< /callout >}}
-
 ## Install
 
-{{< tabs >}}
-  {{< tab name="Linux (Omarchy / Arch)" >}}
-  An Arch package is built from the source checkout:
-  ```bash
-  cd packaging/arch && makepkg -si
-  ```
-  Kinethos then appears in the app launcher.
-  {{< /tab >}}
-  {{< tab name="Linux (AppImage)" >}}
-  A self-contained `Kinethos_<version>_<arch>.AppImage` (it bundles WebKit) runs on most distributions:
-  ```bash
-  chmod +x Kinethos_*.AppImage && ./Kinethos_*.AppImage
-  ```
-  {{< /tab >}}
-  {{< tab name="macOS" >}}
-  An Apple Silicon `.dmg` is built in CI. The app is ad-hoc signed but not notarized, so the first launch needs
-  **System Settings → Privacy & Security → Open Anyway** (or `xattr -dr com.apple.quarantine /Applications/Kinethos.app`).
-  {{< /tab >}}
-{{< /tabs >}}
+Download Kinethos for Windows, macOS or Linux from the **[download page](/download/)**, which also has the first-launch steps (the installers aren't code-signed yet). Kinethos then updates itself: it checks for a new version when it starts (you can turn that off in **Settings → Updates**) and installs it when you agree.
 
-Your data lives in the app's data folder (on Linux `~/.local/share/app.kinethos.desktop/`) and is never touched by installing or uninstalling.
+Your data lives in the app's data folder (on Linux `~/.local/share/app.kinethos.desktop/`, on Windows `%APPDATA%\app.kinethos.desktop\`) and is never touched by installing or uninstalling.
 
 ## First steps
 
