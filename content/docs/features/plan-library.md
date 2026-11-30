@@ -23,7 +23,7 @@ You choose a **distance**, a **length**, a **peak weekly volume** and, optionall
 
 Blocks that train for a distance get **distance-specific sessions**:
 
-- **Marathon:** threshold, a midweek **medium-long run**, marathon pace, and long runs with a **marathon-pace finish** every other week in the specific phase.
+- **Marathon:** threshold, a midweek **medium-long run**, marathon pace, and long runs with a **marathon-pace finish** every other week in the specific phase. The build also plans **2–4 key long runs of 32 km** (more at higher volume), late, every other week, with the long runs before them building up so no run jumps more than ~10 %. In those weeks the long run may take up to 40 % of the week; at low volume, where 32 km would be more than that, none is planned and the checks say so. Long runs are planned by **distance with time as the ceiling** (most published plans are written in distance, and they converge on a longest run of 30–32 km: Knopp et al. 2024); for slower runners a key long run is **3 hours at easy pace** when 32 km would take longer.
 - **Half:** cruise intervals, **half-marathon-pace** blocks, long runs with a half-pace finish.
 - **10K / 5K:** short repetitions early, then longer intervals (800 m → 1.6 km) and threshold.
 - **Taper:** volume drops, intensity stays, with race-pace touches.
@@ -46,4 +46,4 @@ Besides the race plans, the library has off-race blocks: **recovery** (short or 
 
 ## Sources
 
-Daniels' *Running Formula* (phases, paces, quality caps); Pfitzinger & Douglas, *Advanced Marathoning* (medium-long runs, marathon-pace long runs, volume bands); the Hansons method (long-run caps at lower volume); Canova (marathon-specific endurance); Seiler (intensity distribution); Bosquet et al. 2007 (taper meta-analysis); Frandsen et al. 2025, *BJSM* (single-run spikes and injury). Plans are generated from these principles; no published plan is copied.
+Daniels' *Running Formula* (phases, paces, quality caps); Pfitzinger & Douglas, *Advanced Marathoning* (medium-long runs, marathon-pace long runs, volume bands); the Hansons method (long-run caps at lower volume); Canova (marathon-specific endurance); Seiler (intensity distribution); Bosquet et al. 2007 (taper meta-analysis); Frandsen et al. 2025, *BJSM* (single-run spikes and injury); Doherty et al. 2020 (more 32 km+ runs went with faster marathons); Knopp et al. 2024 (92 published marathon plans: 30–32 km longest runs, pyramidal intensity). Plans are generated from these principles; no published plan is copied.

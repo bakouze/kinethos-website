@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 63 methods, 46 sources (10 A, 24 B, 23 C, 6 definitions).
+In total: 64 methods, 47 sources (10 A, 24 B, 24 C, 6 definitions).
 
 ## Shape & race
 
@@ -86,13 +86,13 @@ In total: 63 methods, 46 sources (10 A, 24 B, 23 C, 6 definitions).
 | **Acute:chronic workload ratio** | **A** · Research | Last 7 days' average daily load against the last 28 days'. Shown as information when it peaks above 1.5. | [Gabbett 2016](#src-gabbett2016), [Impellizzeri et al. 2020](#src-impellizzeri2020) |
 | **Quality session limits** | **B** · Published model or practice | Limits on how much work at one intensity a single session should hold, relative to the week. | [Daniels' Running Formula](#src-danielsformula) |
 | **Long-run duration** | **B** · Published model or practice | Long runs beyond 150 minutes (about 3 h in a marathon build) add fatigue faster than fitness. | [Daniels' Running Formula](#src-danielsformula) |
-| **Long-run share of the week** | **C** · Kinethos heuristic | Notes a long run above a third of the week's running; warns above 40 %. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
+| **Long-run share of the week** | **C** · Kinethos heuristic | Notes a long run above a third of the week's running; warns above 40 %. | [Daniels' Running Formula](#src-danielsformula) *(context)*, [Knopp et al. 2024](#src-knopp2024) *(context)* |
 | **Hard and easy days** | **B** · Published model or practice | Hard sessions on consecutive days, a gym session or long ride the day before a key run, or a week without a rest day. | [Seiler 2010](#src-seiler2010), [Casado et al. 2022](#src-casado2022), [Stöggl & Sperlich 2014](#src-stoggl2014), [Doma & Deakin 2014](#src-doma2014) *(context)* |
 | **Planned session load** | **C** · Kinethos heuristic | The load a planned session is expected to add, on the same scale as the activities' training load, so plan and actual can share one chart. | [Strava: Relative Effort](#src-stravare) *(context)* |
 | **Workout profile** | Definition | A planned session drawn step by step: each bar's width is the step's time (or distance) and its height the target speed, so faster steps stand taller. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
 | **What the week trains** | **B** · Published model or practice | The week's running minutes grouped by the quality each pace develops, where the week sits in its block, and how much of it is easy. | [Daniels' Running Formula](#src-danielsformula), [Seiler 2010](#src-seiler2010) *(context)* |
 | **Intensity mix, week by week** | **C** · Kinethos heuristic | How each week's running time splits into easy, moderate and hard: what you did in past weeks, what the plan asks from this week on. | [Seiler 2010](#src-seiler2010) *(context)*, [Treff et al. 2019](#src-treff2019) *(context)*, [Casado et al. 2022](#src-casado2022) *(context)*, [Friel: Setting zones](#src-frielzones) *(context)*, [Garmin: Heart rate zones](#src-garminhrzones) *(context)* |
-| **Intensity distribution shape** | **B** · Published model or practice | The shape of the easy / moderate / hard split: pyramidal, polarized, threshold-heavy or mostly easy, against what the block calls for. | [Casado et al. 2022](#src-casado2022), [Treff et al. 2019](#src-treff2019), [Stöggl & Sperlich 2014](#src-stoggl2014) *(context)*, [Rosenblat et al. 2019](#src-rosenblat2019) *(context)* |
+| **Intensity distribution shape** | **B** · Published model or practice | The shape of the easy / moderate / hard split: pyramidal, polarized, threshold-heavy or mostly easy, against what the block calls for. | [Casado et al. 2022](#src-casado2022), [Treff et al. 2019](#src-treff2019), [Knopp et al. 2024](#src-knopp2024) *(context)*, [Stöggl & Sperlich 2014](#src-stoggl2014) *(context)*, [Rosenblat et al. 2019](#src-rosenblat2019) *(context)* |
 | **Runs per week** | **C** · Kinethos heuristic | How many runs a week gets: your choice on the block, or from its volume so that no easy run gets too long. | [Daniels' Running Formula](#src-danielsformula) *(context)*, [Doherty et al. 2020](#src-doherty2020) *(context)* |
 | **Edited volume** | Definition | How much your edits added to or removed from the generated week. | – |
 
@@ -107,17 +107,18 @@ In total: 63 methods, 46 sources (10 A, 24 B, 23 C, 6 definitions).
 | **Taper** | **A** · Research | A taper should end on the race and cut volume by roughly 35–70 % from the peak. | [Bosquet et al. 2007](#src-bosquet2007) |
 | **Recovery after a race** | **C** · Kinethos heuristic | An A race or a marathon should be followed by a recovery block (2 weeks after a marathon). | – |
 | **Peak volume for the goal** | **C** · Kinethos heuristic | Compares the plan's peak weekly running with what's typical for the marathon goal time. | [Doherty et al. 2020](#src-doherty2020) *(context)* |
-| **Long runs of 32 km or more** | **C** · Kinethos heuristic | Counts the runs of 32 km or more in the 16 weeks before a marathon, and notes when there are fewer than two. | [Doherty et al. 2020](#src-doherty2020) *(context)* |
+| **Long runs of 32 km or more** | **C** · Kinethos heuristic | Counts the runs of 32 km or more in the 16 weeks before a marathon, and notes when there are fewer than two. | [Doherty et al. 2020](#src-doherty2020) *(context)*, [Knopp et al. 2024](#src-knopp2024) *(context)* |
 | **Plan structure checks** | **C** · Kinethos heuristic | Overlapping blocks, unplanned weeks, A races too close together, a plan starting far above current volume, a goal without a race. | [Nielsen et al. 2014](#src-nielsen2014) *(context)*, [Fredette et al. 2022](#src-fredette2022) *(context)* |
 
 ## Plan library
 
 | Method | Evidence | What it is | Sources |
 |---|---|---|---|
+| **Key long runs in a marathon build** | **C** · Kinethos heuristic | Marathon builds plan several 32 km long runs before the taper, with long runs building up to them, instead of keeping the long run at a fixed 30 % of the week. | [Doherty et al. 2020](#src-doherty2020) *(context)*, [Knopp et al. 2024](#src-knopp2024) *(context)*, [Frandsen et al. 2025](#src-frandsen2025) *(context)*, [Daniels' Running Formula](#src-danielsformula) *(context)* |
 | **Plan phases** | **B** · Published model or practice | Plans follow Daniels' four phases: foundation, early quality, transition quality and final quality (ending in the taper). | [Daniels' Running Formula](#src-danielsformula) |
 | **Taper length and shape** | **A** · Research | Progressive volume cuts with intensity kept: ≈ 80 → 60 → 40 % of peak for a marathon, ≈ 70 → 45 % for a 2-week taper. | [Bosquet et al. 2007](#src-bosquet2007) |
 | **Suggested peak volume** | **C** · Kinethos heuristic | The peak weekly km a plan suggests: from the goal table, scaled for shorter races, else from current volume. | [Riegel 1981](#src-riegel1981) *(context)*, [Doherty et al. 2020](#src-doherty2020) *(context)* |
-| **Long-run caps and session patterns** | **B** · Published model or practice | Each distance has its own weekly pattern and long-run cap: 90′ (5K), 100′ (10K), 120′ (half), 180′ and a band cap (marathon). | [Daniels' Running Formula](#src-danielsformula) |
+| **Long-run caps and session patterns** | **B** · Published model or practice | Each distance has its own weekly pattern and long-run cap: 90′ (5K), 100′ (10K), 120′ (half), 180′ and a band cap (marathon). | [Daniels' Running Formula](#src-danielsformula), [Knopp et al. 2024](#src-knopp2024) *(context)* |
 | **Cut-back weeks** | **C** · Kinethos heuristic | Every few weeks a lighter week to absorb training. | – |
 | **Recovery after a race (plan library)** | **C** · Kinethos heuristic | Placing a plan adds a recovery block after its race. | – |
 
@@ -167,6 +168,8 @@ In total: 63 methods, 46 sources (10 A, 24 B, 23 C, 6 definitions).
   *The ACWR is not a valid causal factor for injury; as a ratio it adds noise and statistical artefacts.*
 - <a id="src-jones2024"></a>Jones AM. The fourth dimension: physiological resilience as an independent determinant of endurance exercise performance. J Physiol. 2024;602(17):4113–4128. [doi:10.1113/JP284205](https://doi.org/10.1113/JP284205) · checked 2026-11-30.  
   *Resilience (durability) as a fourth determinant of endurance performance beside VO2max, threshold and economy.*
+- <a id="src-knopp2024"></a>Knopp M, Appelhans D, Schönfelder M, Seiler S, Wackerhage H. Quantitative analysis of 92 12-week sub-elite marathon training plans. Sports Med Open. 2024;10:50. [doi:10.1186/s40798-024-00717-5](https://doi.org/10.1186/s40798-024-00717-5) · checked 2026-11-30.  
+  *92 published sub-elite plans, last 12 weeks: most written by distance (by our count of its table, 46 by distance, 44 both, 2 by time only); longest run 30–32 km whatever the weekly volume (peak-week long run ≈ 30–32 km in all groups, ≈ 24–51 % of that week); pyramidal intensity. Describes practice; no evidence of the plans' effectiveness.*
 - <a id="src-londeree1997"></a>Londeree BR. Effect of training on lactate/ventilatory thresholds: a meta-analysis. Med Sci Sports Exerc. 1997;29(6):837–843. [doi:10.1097/00005768-199706000-00016](https://doi.org/10.1097/00005768-199706000-00016) · checked 2026-11-30.  
   *Thresholds rise much more in sedentary (ES 2.32) than conditioned subjects (ES 0.63, non-significant); conditioned subjects tend to respond better to high-intensity training (ES 1.1 vs 0.4); detraining lowers thresholds.*
 - <a id="src-maunder2021"></a>Maunder E, Seiler S, Mildenhall MJ, Kilding AE, Plews DJ. The importance of 'durability' in the physiological profiling of endurance athletes. Sports Med. 2021;51(8):1619–1628. [doi:10.1007/s40279-021-01459-0](https://doi.org/10.1007/s40279-021-01459-0) · checked 2026-11-30.  
