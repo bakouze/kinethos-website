@@ -19,7 +19,7 @@ Each 30-minute test also gives your **threshold heart rate**: the average over i
 - **Zones of the time:** every past run is scored against the test before it, so a run from last spring is judged by last spring's fitness.
 - **Max heart rate** is measured from your files (the highest 5-second average, so a strap glitch doesn't count), instead of an age formula or the watch's guess.
 - **Easy runs:** how much of your easy-paced runs was spent above easy heart rate, over the last 4 and 12 weeks.
-- **Time in zones:** your running time per zone over the last 4, 12 or 26 weeks, grouped into easy, moderate and hard.
+- **Time in zones:** your running time per zone over the last 4, 12 or 26 weeks, grouped into easy, moderate and hard, and named by its shape: *pyramidal* (most time easy, then moderate, then hard: how elite marathoners train), *polarized* (more hard than moderate) or *threshold-heavy*, against what your current block calls for.
 - **In every workout:** a heart-rate guide next to each pace: a ceiling for easy running, a check for marathon pace and threshold. Intervals and repetitions go by pace, because heart rate lags in short efforts.
 
 Where the research stops (grouping seven zones into easy, moderate and hard; pairing pace zones with heart-rate zones), the method cards say it's Kinethos's own rule.

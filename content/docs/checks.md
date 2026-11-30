@@ -17,9 +17,10 @@ Every finding has a **severity**, a **reason** and a **suggestion**. Thresholds 
 | Coverage gap | Running weeks with no block before the plan horizon | Warning ≥ 2 weeks, note for 1 |
 | Volume jump | Week km more than **+15 %** above the highest of the previous 3 weeks (and ≥ 5 km); recovery blocks exempt; past weeks use actual km. A note since a 2025 study found no link between weekly increases and injury (see *single-run spike*) | Note |
 | Taper depth | The taper's last week vs the peak before it: flagged outside a 35–70 % cut (best results at 41–60 %, Bosquet et al. 2007) | Note |
-| Plan start | Next planned week > 30 % (and ≥ 8 km) above the last 2–4 weeks' actual average | Warning |
+| Plan start | Next planned week > 30 % (and ≥ 8 km) above the last 2–4 weeks' actual average. A note since a review of 36 studies found links between load changes and injury conflicting (Fredette et al. 2022) | Note |
 | A races too close | Less than 8 weeks apart (12 if both are marathons) | Warning |
 | Goal fit | Peak km in the 16 weeks before a marathon vs a typical peak: 2:45 → 110 · 2:50 → 100 · 3:00 → 90 · 3:10 → 80 · 3:20 → 70 · 3:40 → 60 · else 50 km/week | Warning if below, note if it fits |
+| Long runs of 32 km+ | Fewer than 2 runs of 32 km or more in the 16 weeks before a marathon goal; more such runs went with faster marathons across 85 studies (Doherty et al. 2020). The count also shows in *Goal fit* | Note |
 | Long-term goal | No matching race planned before the goal date | Note |
 | Consistency | Weeks below the goal's minimum, outside recovery/taper/off-season | Warning |
 | Block type fit | Off-season or return-to-run above ~40 km/week, recovery above ~60: the week gets more runs but no structure; one click switches to Aerobic volume (≥ 55 km), Aerobic base, or Run maintenance when flat | Warning |
