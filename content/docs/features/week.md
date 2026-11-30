@@ -5,11 +5,11 @@ weight: 5
 
 Every week of the plan becomes concrete sessions you can see, move and edit.
 
-![A week where the long run was moved next to intervals: the check explains why and offers a one-click fix](/images/week-check.jpg)
-
 ## This week in the plan
 
 The week opens with its context: the running block and week number, the block's purpose, and the weeks left to the next race. A strip of running km shows where the week sits in the build, each bar split into easy, moderate and hard time (what you did, from heart-rate zones, for past weeks; what the plan asks, from paces, for the weeks ahead), and a seven-day chart shows each day's minutes by what they train. Alongside, **what it trains**: running minutes for aerobic endurance, race pace, threshold, and VO2max & speed, each with what it develops (Jack Daniels' purposes of each pace), plus the share that's easy. It shows the stimulus, not a forecast of fitness gained.
+
+![A taper week in its plan: running km week by week split by intensity, the week's minutes by what they train, and what it develops](/images/week-overview.jpg)
 
 ## Generated sessions
 
@@ -29,12 +29,14 @@ Each run has steps (warm-up, repeats of work and recovery, cool-down) with a pac
 
 **Click** a session to see it before changing anything: distance, duration, planned load, the **quality** it holds (time and distance faster than easy pace), and a **workout profile**: one bar per step, as wide as the step lasts (or as long as it runs, with the *Distance* toggle) and as tall as its target speed, with the key paces written on top. Reps, recoveries and where the hard part sits read at a glance; hover a bar for its pace, distance and time. The step list underneath gives the exact paces from your current fitness.
 
+![A marathon-pace session: key numbers, the workout profile with its paces, and the steps](/images/session-detail.jpg)
+
 ## Editing
 
 **Drag** a session to another day, open it and click **Edit** to change its steps, title or distance (*Cancel* goes back without saving), **+ Add** a session to any day, **Reset** a session or the whole week. Changes apply to that week only; untouched weeks keep following the plan.
 
-![Editing a structured session: steps, repeats and paces](/images/session-editor.jpg)
-
 ## Week checks
 
 Back-to-back hard days (with a one-click *move back* or *swap*), long run over a third of the week, no rest day, gym or a long ride the day before a key run, load spikes, and edits that change the week's volume by more than 10 %. Any finding can be ignored. Details in [Checks](../../checks/).
+
+![A week where the long run was moved next to intervals: the check explains why and offers a one-click fix](/images/week-check.jpg)
