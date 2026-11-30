@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 64 methods, 47 sources (10 A, 24 B, 24 C, 6 definitions).
+In total: 65 methods, 47 sources (10 A, 24 B, 24 C, 7 definitions).
 
 ## Shape & race
 
@@ -102,6 +102,7 @@ In total: 64 methods, 47 sources (10 A, 24 B, 24 C, 6 definitions).
 |---|---|---|---|
 | **What each block trains** | **B** · Published model or practice | Whether each block develops, maintains or lets fade five qualities (VO2max, speed & economy, threshold, durability, endurance), from its planned sessions. | [Milanović et al. 2015](#src-milanovic2015), [Londeree 1997](#src-londeree1997), [Balsalobre-Fernández et al. 2016](#src-balsalobre2016), [Mujika & Padilla 2000 (I)](#src-mujika2000a), [Mujika & Padilla 2000 (II)](#src-mujika2000b), [Barnes & Kilding 2015](#src-barnes2015) *(context)*, [Maunder et al. 2021](#src-maunder2021) *(context)*, [Tanda 2011](#src-tanda2011) *(context)* |
 | **Season forecast** | **C** · Kinethos heuristic | A range for each quality from today to the season's goal race, as % of the level the goal needs, chained block by block and checked against your tests. | [Milanović et al. 2015](#src-milanovic2015) *(context)*, [Bacon et al. 2013](#src-bacon2013) *(context)*, [Londeree 1997](#src-londeree1997) *(context)*, [Mujika & Padilla 2000 (II)](#src-mujika2000b) *(context)*, [Rosenblat et al. 2019](#src-rosenblat2019) *(context)* |
+| **Planned vs done (progress files)** | Definition | In an athlete's progress file: the running km done as a share of the km planned, over the weeks that had a plan. | – |
 | **Block settings vs type** | **C** · Kinethos heuristic | Flags a block whose volume doesn't fit its type, a big step up inside a block, and a long building block without a cutback, each with a one-click fix. | [Nielsen et al. 2014](#src-nielsen2014) *(context)*, [Frandsen et al. 2025](#src-frandsen2025) *(context)*, [Fredette et al. 2022](#src-fredette2022) *(context)* |
 | **Weekly volume jump** | **A** · Research | Notes a planned week more than 15 % (and 5 km) above the biggest of the 3 weeks before it. | [Frandsen et al. 2025](#src-frandsen2025), [Nielsen et al. 2014](#src-nielsen2014) *(context)*, [Fredette et al. 2022](#src-fredette2022) *(context)* |
 | **Taper** | **A** · Research | A taper should end on the race and cut volume by roughly 35–70 % from the peak. | [Bosquet et al. 2007](#src-bosquet2007) |

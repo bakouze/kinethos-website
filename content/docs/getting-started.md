@@ -35,6 +35,10 @@ Your data lives in the app's data folder (on Linux `~/.local/share/app.kinethos.
 
 {{% steps %}}
 
+### Follow the setup
+
+On first launch a short setup asks for your watch, your goal race, a recent result (or a 30-minute test later), your heart rate and commute, and builds a first plan from the library. Got a plan from a coach instead? Skip that last step and open their file under **Macro plan → Share → Open a file**. The setup can be run again from **Settings**.
+
 ### Connect Garmin
 
 Create a personal API key in Garmin Connect (**Settings → Personal API token**), paste it in Kinethos under **Settings → Garmin Connect**, and click **Sync Garmin**. The first sync brings in your history, 24 months of activity files and health data. Everything is stored locally. See [Garmin sync](../features/garmin-sync/).

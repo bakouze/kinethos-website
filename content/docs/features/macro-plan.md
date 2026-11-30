@@ -28,6 +28,14 @@ Each block has a type (recovery, aerobic base, aerobic volume, maintenance, spee
 - **Races**: date, sport, distance, priority A/B/C, "date TBC", and the result once raced.
 - **Goals**: a time at a race (*sub-3:00 at Valencia 2027*), a long-term target (*sub-2:50 marathon by 2029*), or a consistency goal (*≥ 40 km/week running outside recovery and taper*).
 
+## Sharing plans
+
+For a coach and the athletes they help, without accounts or a server: plans and progress travel as `.kinethos` files you send however you like (email, messaging). **Share** in the macro plan has three tabs.
+
+- **Send a plan.** Build one for an athlete from the [plan library](../plan-library/) (their race, distance, target time, current km per week, plan length and peak), or pick a range of weeks from your own plan. Kinethos saves it as a file; your own plan doesn't change.
+- **Send my progress.** For your coach: the last 4 to 26 weeks, each with the running km planned and done, the number of runs, the longest run and the time spent easy, moderate and hard (from your own heart-rate zones), plus your 30′ tests, races and goals, current fitness and your plan ahead. **Summaries only:** no activity names, routes, heart-rate recordings or daily health data.
+- **Open a file.** A plan file is previewed against your plan before anything changes: what it adds, what it removes and which blocks it shortens. A *Hand-over* list flags the transitions, such as no recovery after the race, a gap or a big step in volume into what you had planned next. **Accept** replaces only the weeks and the sport the plan covers: what comes before and after stays, and *Undo* brings your previous plan back. A progress file opens read-only: planned vs done, a weekly table with the intensity of each week, tests, races and the plan ahead.
+
 ## Checks
 
 The **Checks** panel lists every finding with severity, reason and suggestion; block findings (a volume that doesn't fit the type, a steep step inside a block, a long build without cutbacks) come with a one-click fix; see [Checks](../../checks/) for all rules and thresholds.

@@ -27,7 +27,7 @@ The proof of concept was planned as four weeks of ~10 hours, starting late Novem
 | **3c · Season forecast** | The blocks to your goal race, what each does to VO2max, speed, threshold, durability and endurance, and a range for each to race day, checked against your tests | ✅ Done |
 | **4 · AI assistant** | An opt-in assistant that proposes plan changes you review as a diff (with the checks re-run) before anything is applied | Planned |
 | **5 · Web app** | A hosted version with accounts, for friends to try | Planned |
-| **6 · Friends edition** | Install on Windows, macOS or Linux; a first-run setup (your watch, your goal race, a recent result) instead of the author's defaults; plans shared as files between a coach and an athlete, with an optional progress file back; signed builds and automatic updates | Planned · next after the 2027 planning |
+| **6 · Friends edition** | Install on Windows, macOS or Linux; a first-run setup (your watch, your goal race, a recent result) instead of the author's defaults; plans shared as files between a coach and an athlete, with a progress file back; downloads and automatic updates | In progress: first-run setup and plan and progress files done; Windows builds and downloads next |
 | **7 · More watches** | Import FIT, GPX and TCX files from any watch (or watch a folder), including Apple Watch through an iPhone export app; automatic sync for Polar and Coros. No Strava API | Planned |
 | **8 · Coaching platform** | Athlete and coach accounts on the web app: a coach plans for several athletes, both see the same plan and checks, comments on sessions; server-side sync with Garmin, Coros, Polar and Suunto | Long term |
 
