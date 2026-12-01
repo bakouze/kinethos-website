@@ -7,6 +7,13 @@ weight: 2
 
 What changed in each version, newest first. Kinethos shows the same notes when it offers an update (everything since your version) and once after the update installs. To get the latest version, see [Download](/download/); an installed Kinethos updates itself.
 
+## 0.10.3
+
+*1 December 2026*
+
+- **Feedback from the app:** Settings → Feedback writes a bug report or an idea and opens your email app with it, ready for a screenshot. Kinethos itself sends nothing; you send the email. Error messages have a *Report this* link that fills the form in.
+- Reports are filed in the project's tracker after an AI assistant writes a title and summary and removes personal details; your email address isn't put in the tracker. Tick *Write back to me* for a thank-you and a note when it ships. The privacy policy explains it (section 11).
+
 ## 0.10.2
 
 *1 December 2026*

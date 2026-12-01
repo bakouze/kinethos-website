@@ -5,7 +5,7 @@ weight: 8
 
 *Updated 1 December 2026.* Where every phase stands, what is left in each, and what comes next. The [roadmap](../roadmap/) explains the phases; the [decision log](../decisions/) records why.
 
-**Current version: 0.10.2** for Windows, macOS and Linux ([download](/download/)); installed apps update themselves. What changed in each version: [Changelog](/docs/changelog/).
+**Current version: 0.10.3** for Windows, macOS and Linux ([download](/download/)); installed apps update themselves. What changed in each version: [Changelog](/docs/changelog/).
 
 ## At a glance
 
@@ -43,6 +43,7 @@ weight: 8
 - **Forecast for every distance (D119):** the race-day forecast and the training profile work for 5K, 10K, half and marathon goals, each judged on the qualities that decide its distance.
 - **10K threshold dose and forecast doses (D120, D121):** more threshold work in 10K plans (full sessions, threshold blocks in the long run from 65 km a week); the forecast counts intervals toward threshold and fades fitness more slowly while volume holds.
 - **Release notes (D122):** the app shows what's new when it offers an update and after it installs; see the [Changelog](../changelog/).
+- **Feedback (D124):** Settings → Feedback sends a bug or an idea by email; it's filed in the project's tracker after an AI tidy-up, without your address ([privacy policy](/privacy/), section 11).
 - **Reach (14):** downloads and installs counted from our own server logs, website visits without cookies, search traffic; nothing tracked inside the app ([privacy policy](/privacy/)).
 - **Season view (12):** one build at a time: drag phases and weekly km, see the race-day forecast on the same weeks, choose lighter weeks and each week's key sessions with what each option trains ([Season](../features/season/)).
 - **Workout variety (10):** plans for every distance go base → hills → speed → threshold → race-specific, with 0–2 quality sessions a week by level, sessions that rotate formats week to week, and hill sessions with a no-hill alternative ([Plan library](../features/plan-library/)).

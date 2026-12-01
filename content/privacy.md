@@ -42,11 +42,11 @@ Only to compute what the app shows you: training load, fitness and form, trainin
 
 ## 6. Artificial intelligence
 
-The current app uses **no artificial intelligence** and sends no data to any AI service. An optional AI assistant is on the roadmap. If it ships, it will be **off by default**, will ask for your explicit consent before any of your data is processed by an AI system, will let you withdraw that consent at any time, and this policy will say which provider is used and for what.
+The app uses **no artificial intelligence** and sends no data to any AI service. Feedback emails you choose to send us are read by an AI model to file them (section 11). An optional AI assistant is on the roadmap. If it ships, it will be **off by default**, will ask for your explicit consent before any of your data is processed by an AI system, will let you withdraw that consent at any time, and this policy will say which provider is used and for what.
 
 ## 7. Sharing
 
-Kinethos does not sell, share or transfer your data to anyone. The outbound connections are to Garmin, to fetch your own data with your own key, and the update check above.
+Kinethos does not sell, share or transfer your data to anyone. The outbound connections are to Garmin, to fetch your own data with your own key, and the update check above. Feedback you email us is handled as described in section 11.
 
 You can choose to share with a coach or an athlete yourself: **plan files** and **progress files** (Macro plan → Share) are files saved on your computer that you send however you like. A progress file holds weekly summaries (running km planned and done, number of runs, longest run, time per intensity), your 30-minute tests, races and goals, your current fitness and your plan ahead. It holds **no** activity names, routes, heart-rate recordings or daily health data. Kinethos never sends these files anywhere itself.
 
@@ -66,6 +66,17 @@ A hosted web version with accounts may come later. It would have its own terms a
 
 There is no advertising tracker, no Google Analytics and no cookie on this website.
 
-## 11. Contact
+## 11. Feedback
+
+**Settings → Feedback** writes a bug report or an idea and opens your email app with it; Kinethos itself sends nothing. The report includes the app's version and your operating system, and what you typed. Nothing happens until you send that email to feedback@kinethos-training.com. Then:
+
+- **Receiving.** The email is received by Amazon SES (Amazon Web Services) in the EU (Ireland) and stored, with your address and any screenshots, in a private bucket in Ireland. These raw emails are **deleted automatically after 90 days**.
+- **AI summary.** An AI model (Anthropic's Claude, run on Amazon Bedrock in the EU) reads the report to write a title and a short summary, suggest which part of the app it concerns, spot duplicates, and **remove personal details** such as health information or other people's names. It is used only for that.
+- **The project's tracker.** The title, the summary, your report with personal details removed and your screenshots are filed as an issue in Linear, the service we use to track Kinethos's work, which may store it outside the EU. **Your email address is not put in Linear.**
+- **Writing back.** If you tick *Write back to me* (or simply email us), your address is kept in the private bucket in Ireland so we can thank you and tell you when the fix or idea ships; it is deleted once we've done that. Untick it and we won't write back.
+
+You can ask us to delete a report and your address at any time (section 12).
+
+## 12. Contact
 
 Questions about this policy or your data: [privacy@kinethos-ai.com](mailto:privacy@kinethos-ai.com).
