@@ -174,6 +174,7 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D107 🚧 | Friends edition: no built-in personal defaults, a first-run setup, plans shared as files (accepting replaces only the weeks and sport they cover, transitions flagged) and progress files back (summaries only); downloads from this site | Friends can install it for their own goals, and a coach can send plans and follow progress without accounts |
 | D108 ✅ | A Kinethos brand: an "instrument" look, dark first, glacier blue with an ice-white snow cap, a mark of successive summits (and the same climbs as weekly bars), summits as race markers, Inter Tight, Inter and JetBrains Mono; see [Brand](../brand/) | It looked like a default app; friends now install it |
 | D109 ✅ | The site moves to kinethos-training.com; kinethos-ai.com keeps serving it for now, and apps installed before keep updating from it | The name says what Kinethos is: a training planner |
+| D110 ✅ | Plans go base → hills → speed → threshold → race-specific; 0–2 quality sessions a week by level; sessions rotate formats (Norwegian-style threshold reps for the upper levels); hills with a no-hill alternative | Generated weeks were repetitive and almost all threshold; coaching practice and research put hills and speed early and vary the work |
 
 ## Ways of working
 

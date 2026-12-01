@@ -25,6 +25,7 @@ weight: 8
 | **7 · More watches** | Planned | Not started |
 | **8 · Coaching platform** | Long term | Builds on the web app |
 | **9 · Brand** | ✅ Done | New screenshots on this site |
+| **10 · Workout variety** | ✅ Done | Strength sessions and a training-monotony check, later |
 
 ## Done
 
@@ -35,6 +36,7 @@ weight: 8
 - **Season forecast (3c):** what each block trains, and a range per quality to race day, scored by tests.
 - **Friends edition (6):** a first-run setup, no built-in personal defaults, plan files from a coach and progress files back, Windows support, downloads and signed automatic updates, *Start over*.
 - **Brand (9):** the dark-first "instrument" look, the successive-summits mark, summits as race markers, bundled fonts, a validated data palette ([Brand](../brand/)).
+- **Workout variety (10):** plans for every distance go base → hills → speed → threshold → race-specific, with 0–2 quality sessions a week by level, sessions that rotate formats week to week, and hill sessions with a no-hill alternative ([Plan library](../features/plan-library/)).
 
 ## Left in the open phases
 
