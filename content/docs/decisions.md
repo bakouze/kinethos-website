@@ -177,6 +177,9 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D110 ✅ | Plans go base → hills → speed → threshold → race-specific; 0–2 quality sessions a week by level; sessions rotate formats (Norwegian-style threshold reps for the upper levels); hills with a no-hill alternative | Generated weeks were repetitive and almost all threshold; coaching practice and research put hills and speed early and vary the work |
 | D111 🚧 | Apple Watch first: import a Strava export or activity files (done), then a Kinethos iPhone app that syncs Apple Health and puts sessions on the Watch | No server or desktop API for Apple Health; no paid third-party app for the athlete |
 | D112 ✅ | Runs you did open in detail and compare with the planned run of their day, rep by rep when the laps line up | Judging how well a plan is followed needs more than "✓ Run 7 km" |
+| D114 📋 | Season becomes the place to plan one build week by week, between Macro plan (years) and Week (days) | The planned-vs-actual charts told little about the blocks ahead and allowed no changes |
+| D115 📋 | A coach view: several athletes, their plans edited in the app before the files are shared; the Share panel waits for it | Sharing felt like an afterthought for someone coaching several runners |
+| D116 🚧 | Season shows one build: a chart of phases and weekly km with the race-day forecast on the same weeks, and a ledger of weeks by phase; weekly km, lighter weeks, phase ends and each week's key sessions change there, with what each option trains | Chosen from three mockups; one week axis makes a phase read straight down to its impact |
 | D113 🚧 | A UI/UX audit against published practice (usability, WCAG 2.2, data presentation): 24 findings, all fixed in a first round | After nine phases of features, check the whole app with fresh eyes before more people use it |
 
 ## Ways of working

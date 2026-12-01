@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 71 methods, 54 sources (10 A, 24 B, 30 C, 7 definitions).
+In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
 
 ## Shape & race
 
@@ -122,6 +122,7 @@ In total: 71 methods, 54 sources (10 A, 24 B, 30 C, 7 definitions).
 | **Plan phases** | **C** · Kinethos heuristic | Plans go from general to specific: base → hills → speed → threshold → race-specific, then the taper. | [Daniels' Running Formula](#src-danielsformula) *(context)*, [Haugen et al. 2022](#src-haugen2022) *(context)*, [Kenneally et al. 2018](#src-kenneally2018) *(context)* |
 | **Quality sessions per week** | **C** · Kinethos heuristic | How many hard sessions a week a plan holds, by volume band: Starter 0 in the base and 1 after; Intermediate 1 then 2; Advanced and above 2 from the start. The long run comes on top. | [Haugen et al. 2022](#src-haugen2022) *(context)*, [Casado et al. 2022](#src-casado2022) *(context)*, [Kenneally et al. 2018](#src-kenneally2018) *(context)* |
 | **Rotating session formats** | **C** · Kinethos heuristic | Quality sessions change format week to week instead of one rep getting longer; the work they hold grows through the block and with the band. | [Haugen et al. 2022](#src-haugen2022) *(context)*, [Casado et al. 2023](#src-casado2023) *(context)*, [Casado et al. 2021](#src-casado2021) *(context)*, [Seiler et al. 2013](#src-seiler2013) *(context)*, [Daniels' Running Formula](#src-danielsformula) *(context)* |
+| **Key-session options (Season)** | **C** · Kinethos heuristic | In Season, each week's key sessions can be swapped for another format or session type; the panel says how the plan picked the session and what each option trains. | [Daniels' Running Formula](#src-danielsformula) *(context)*, [Barnes et al. 2013](#src-barnes2013) *(context)*, [Haugen et al. 2022](#src-haugen2022) *(context)* |
 | **Hill sessions** | **B** · Published model or practice | Hill sprints in the base and speed phases, hill repeats in the hills phase: strength and economy before faster work. | [Barnes et al. 2013](#src-barnes2013), [Barnes & Kilding 2015](#src-barnes2015) *(context)*, [Haugen et al. 2022](#src-haugen2022) *(context)* |
 | **Taper length and shape** | **A** · Research | Progressive volume cuts with intensity kept: ≈ 80 → 60 → 40 % of peak for a marathon, ≈ 70 → 45 % for a 2-week taper. | [Bosquet et al. 2007](#src-bosquet2007) |
 | **Suggested peak volume** | **C** · Kinethos heuristic | The peak weekly km a plan suggests: from the goal table, scaled for shorter races, else from current volume. | [Riegel 1981](#src-riegel1981) *(context)*, [Doherty et al. 2020](#src-doherty2020) *(context)* |

@@ -9,7 +9,7 @@ Kinethos has four views, from the big picture to the single session.
   {{< card link="where-i-stand/" title="Where I stand" subtitle="Readiness, shape & race prediction, profile, recovery, load" >}}
   {{< card link="macro-plan/" title="Macro plan" subtitle="Races, goals, blocks on a multi-year timeline" >}}
   {{< card link="plan-library/" title="Plan library" subtitle="Research-based plans, 5K to marathon, 10–24 weeks" >}}
-  {{< card link="season/" title="Season" subtitle="Planned vs actual, week by week, 3–6 months" >}}
+  {{< card link="season/" title="Season" subtitle="One build to a race, week by week, with the race-day forecast" >}}
   {{< card link="week/" title="Week" subtitle="Structured sessions, editing, week checks" >}}
   {{< card link="fitness/" title="Fitness tests" subtitle="30′ tests and race results drive paces" >}}
   {{< card link="garmin-sync/" title="Garmin sync" subtitle="Activities, activity files and health data from Garmin Connect" >}}

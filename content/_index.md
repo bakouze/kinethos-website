@@ -127,7 +127,7 @@ description: "Plan the seasons, not just the week. A local-first training planne
   <h2>From five years to next Tuesday</h2>
   <div class="k-zoom-grid">
     <div><span class="k-mono k-eyebrow">Years</span><p class="k-see">Races, goals and blocks on a 1, 3 or 5-year timeline.</p><p class="k-check"><b>Checks</b> tapers, recovery after races, gaps, volume jumps, whether your peak fits the goal.</p></div>
-    <div><span class="k-mono k-eyebrow">Season</span><p class="k-see">Planned vs actual running, cycling and load for 3–6 months, with a forecast per quality.</p><p class="k-check"><b>Checks</b> ramps above +15 %, load spikes, what each block trains.</p></div>
+    <div><span class="k-mono k-eyebrow">Season</span><p class="k-see">One build to a race, week by week: drag phases and weekly km, pick each week's key sessions, and see the race-day forecast move.</p><p class="k-check"><b>Checks</b> ramps above +15 %, load spikes, what each block trains.</p></div>
     <div><span class="k-mono k-eyebrow">Week</span><p class="k-see">Structured sessions day by day, with paces and heart-rate guides.</p><p class="k-check"><b>Checks</b> back-to-back hard days, no rest day, gym or long rides before key runs.</p></div>
   </div>
 </section>

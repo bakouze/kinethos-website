@@ -26,6 +26,8 @@ weight: 8
 | **8 · Coaching platform** | Long term | Builds on the web app |
 | **9 · Brand** | ✅ Done | New screenshots on this site |
 | **10 · Workout variety** | ✅ Done | Strength sessions and a training-monotony check, later |
+| **12 · Season view** | ✅ Done | Forecasts for builds to other distances than the marathon |
+| **13 · Coach view** | Planned | Not started |
 | **11 · UI/UX audit** | In progress | Round 1 done (24 fixes); next: the Share panel, a coach reading progress, a screen-reader pass, a session with a first-time athlete, then the website |
 
 ## Done
@@ -37,6 +39,7 @@ weight: 8
 - **Season forecast (3c):** what each block trains, and a range per quality to race day, scored by tests.
 - **Friends edition (6):** a first-run setup, no built-in personal defaults, plan files from a coach and progress files back, Windows support, downloads and signed automatic updates, *Start over*.
 - **Brand (9):** the dark-first "instrument" look, the successive-summits mark, summits as race markers, bundled fonts, a validated data palette ([Brand](../brand/)).
+- **Season view (12):** one build at a time: drag phases and weekly km, see the race-day forecast on the same weeks, choose lighter weeks and each week's key sessions with what each option trains ([Season](../features/season/)).
 - **Workout variety (10):** plans for every distance go base → hills → speed → threshold → race-specific, with 0–2 quality sessions a week by level, sessions that rotate formats week to week, and hill sessions with a no-hill alternative ([Plan library](../features/plan-library/)).
 
 ## Left in the open phases
