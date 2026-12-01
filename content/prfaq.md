@@ -26,9 +26,6 @@ Zoom in on one build and you shape it week by week: drag a phase's end, drag a w
 
 Every number, chart and check opens a **method card**: how it's computed with your values, its evidence level (research, published model or Kinethos's own heuristic) and verified sources.
 
-> "I always had a plan for the race and no plan for my life between races. Now the recovery block, the base and the next build are on one screen, I can see how cycling to work every day fits in, and I know what each block does for race day."
-> *Kinethos creator and first user*
-
 **How it works.**
 1. **Set up in a few minutes.** Download Kinethos for Windows, macOS or Linux and answer a short setup: your watch, your goal race, a recent result. Garmin users sync with their own personal API key; Apple Watch and other watches import a Strava export or FIT, GPX and TCX files. Everything goes into a local database on your machine.
 2. **See where you stand.** An at-a-glance summary, your marathon estimate as a range, your training profile and limiter, recovery trends, weekly volume across sports, and personal heart-rate zones with the time you spend in each.
