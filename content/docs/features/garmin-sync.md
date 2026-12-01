@@ -15,7 +15,7 @@ Kinethos gets your training from **Garmin Connect**, through Garmin's Personal A
 
 | Data | First sync | Later syncs |
 |---|---|---|
-| **Activity summaries**: sport, distance, time, heart rate, time in HR zones, Garmin training load | the whole history | last 14 days |
+| **Activity summaries**: sport, distance, time, heart rate, time in HR zones, Garmin training load | last 24 months (**Full sync** in Settings: the whole history) | last 14 days |
 | **Activity files** (original FIT: per-second pace, HR, cadence, power, laps), runs and rides | last 24 months, downloaded in resumable batches of 25 | up to 25 per sync |
 | **Daily health**: resting HR, overnight HRV (with Garmin's status and balanced range), sleep and score, Body Battery, stress | last 24 months | last 14 days |
 
