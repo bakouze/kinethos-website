@@ -32,9 +32,9 @@ Kinethos shows Garmin data with a "Garmin Connect" credit, as Garmin's developer
 
 When Kinethos starts (you can turn this off in Settings → Updates) or when you click **Check now**, it downloads one small public file, `kinethos-training.com/releases/latest.json` (installs from before December 2026 use the same file on kinethos-ai.com), to see whether a newer version exists. Nothing about you or your data is sent: it is a plain download, like opening a web page. Like any website, the server sees your IP address in its standard access logs. An update is only downloaded and installed when you click **Install**, and only if it carries the Kinethos signature.
 
-## 4. Strava and other files
+## 4. Strava exports and activity files
 
-You can also import a Strava snapshot file you exported yourself. It is read from your disk and stored locally like everything else. Kinethos does not connect to Strava.
+You can import your **Strava export** (the archive Strava emails you from *Settings → My Account → Download or delete your account*) or single activity files (FIT, GPX, TCX) from any watch. They are read from your disk, and the activities and their original files are stored locally like everything else. Kinethos does not connect to Strava. Older Strava snapshot files can still be imported the same way.
 
 ## 5. How the data is used
 

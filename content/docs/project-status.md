@@ -22,7 +22,7 @@ weight: 8
 | **4 · AI assistant** | Planned | Not started |
 | **5 · Web app** | Planned | Not started |
 | **6 · Friends edition** | ✅ Done | A first coached athlete going through it end to end; guides per watch (with phase 7); code-signed installers |
-| **7 · More watches** | Planned | Not started |
+| **7 · More watches** | In progress | 7a done (Strava export and activity files, heart-rate load); the Kinethos iPhone app (Apple Health in, sessions on the Watch); Polar and Coros |
 | **8 · Coaching platform** | Long term | Builds on the web app |
 | **9 · Brand** | ✅ Done | New screenshots on this site |
 | **10 · Workout variety** | ✅ Done | Strength sessions and a training-monotony check, later |
@@ -63,7 +63,7 @@ weight: 8
 
 1. **Close phase 0** after the December marathon, then plan the next season in Kinethos.
 2. **Finish phase 3**, backtest first.
-3. **Phase 7 · More watches:** file import from any watch (FIT, GPX, TCX, or a watched folder; Apple Watch through an iPhone export app), then Polar and Coros sync.
+3. **Phase 7 · More watches:** Apple Watch first, for a runner's first marathon in May 2027: Strava export and activity files (done), then the Kinethos iPhone app with Apple Health sync and sessions on the Watch (TestFlight); Polar and Coros after.
 4. **Phase 4 · AI assistant:** changes proposed as reviewable diffs, then a local MCP server for Claude, then an optional chat. The AI proposes, the rules check, you decide.
 5. **Phase 5 · Web app** on AWS, then **phase 8**, a coaching platform with athlete and coach accounts.
 

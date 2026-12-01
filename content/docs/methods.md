@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 68 methods, 53 sources (10 A, 24 B, 27 C, 7 definitions).
+In total: 69 methods, 54 sources (10 A, 24 B, 28 C, 7 definitions).
 
 ## Shape & race
 
@@ -58,6 +58,7 @@ In total: 68 methods, 53 sources (10 A, 24 B, 27 C, 7 definitions).
 | Method | Evidence | What it is | Sources |
 |---|---|---|---|
 | **Training load per activity** | **B** · Published model or practice | One number per activity for how hard it was, on Strava's Relative Effort scale. | [Strava: Relative Effort](#src-stravare), [Garmin: Training load](#src-garminload) |
+| **Heart-rate load (watches without a load)** | **C** · Kinethos heuristic | For activities with no Relative Effort or Garmin load: Banister's training impulse from duration and average heart rate, on the Relative Effort scale. | [Morton et al. 1990](#src-morton1990) *(context)*, [Calvert et al. 1976](#src-calvert1976) *(context)* |
 | **Fitness and fatigue (CTL, ATL)** | **A** · Research | Fitness = your training load averaged over about six weeks; fatigue = over about one week. | [Calvert et al. 1976](#src-calvert1976), [Coggan: Performance Manager](#src-cogganpmc) |
 | **Form (TSB)** | **B** · Published model or practice | Fitness minus fatigue: above 0 fresh, below −30 heavy fatigue. | [Coggan: Performance Manager](#src-cogganpmc) |
 | **Excluded activities** | **C** · Kinethos heuristic | Recording errors and motorized activities don't count toward load or volume. | – |
@@ -192,6 +193,8 @@ In total: 68 methods, 53 sources (10 A, 24 B, 27 C, 7 definitions).
   *Running velocity and HR at lactate threshold estimated from a 30′ time trial did not differ significantly from the laboratory criterion.*
 - <a id="src-milanovic2015"></a>Milanović Z, Sporiš G, Weston M. Effectiveness of high-intensity interval training (HIT) and continuous endurance training for VO2max improvements: a systematic review and meta-analysis of controlled trials. Sports Med. 2015;45(10):1469–1481. [doi:10.1007/s40279-015-0365-0](https://doi.org/10.1007/s40279-015-0365-0) · checked 2026-11-30.  
   *28 studies, 723 adults (baseline VO2max 40.8 mL/kg/min): endurance training +4.9 and HIT +5.5 mL/kg/min vs controls; HIT +1.2 over endurance training; larger gains with lower baseline fitness and longer programmes.*
+- <a id="src-morton1990"></a>Morton RH, Fitz-Clarke JR, Banister EW. Modeling human performance in running. J Appl Physiol. 1990;69(3):1171–1177. [doi:10.1152/jappl.1990.69.3.1171](https://doi.org/10.1152/jappl.1990.69.3.1171) · checked 2026-12-01.  
+  *Banister's impulse-response model: a quantified training impulse produces fitness and fatigue that decay exponentially; their difference predicts performance, validated on athletes and non-athletes. Basis of TRIMP-style load.*
 - <a id="src-mujika2000a"></a>Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part I: short term insufficient training stimulus. Sports Med. 2000;30(2):79–87. [doi:10.2165/00007256-200030020-00002](https://doi.org/10.2165/00007256-200030020-00002) · checked 2026-11-30.  
   *Under 4 weeks of insufficient stimulus: rapid decline in VO2max and blood volume in highly trained athletes; lactate threshold lowered; milder in recently trained people.*
 - <a id="src-mujika2000b"></a>Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part II: long term insufficient training stimulus. Sports Med. 2000;30(3):145–154. [doi:10.2165/00007256-200030030-00001](https://doi.org/10.2165/00007256-200030030-00001) · checked 2026-11-30.  

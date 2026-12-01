@@ -21,6 +21,10 @@ On first launch a short setup asks for your watch, your goal race, a recent resu
 
 Create a personal API key in Garmin Connect (**Settings → Personal API token**), paste it in Kinethos under **Settings → Garmin Connect**, and click **Sync Garmin**. The first sync brings in your history, 24 months of activity files and health data. Everything is stored locally. See [Garmin sync](../features/garmin-sync/).
 
+### Apple Watch, Coros, Polar or Suunto
+
+Choose **Apple Watch** or **Another watch** in the setup (or use **Settings → Activities from files**) and import your **Strava export**: on strava.com, *Settings → My Account → Download or delete your account → Request your archive*; Strava emails a zip within a few hours. Kinethos reads your whole history with the original files, skips activities it already has, and works out training load from heart rate when the watch doesn't give one. Single FIT, GPX or TCX files work too. A Kinethos iPhone app that syncs Apple Watch runs and puts your sessions on the Watch is in progress.
+
 ### Check where you stand
 
 **Where I stand** shows your readiness, a marathon prediction from your actual training against your goal, your training profile (and its limiter), recovery trends, and load and volume.
