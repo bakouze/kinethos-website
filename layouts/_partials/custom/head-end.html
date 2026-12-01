@@ -1,1 +1,5 @@
 {{- if .IsHome }}<link rel="stylesheet" href="{{ "css/home.css" | relURL }}">{{ end -}}
+{{- /* Visitor counts (D117): GoatCounter, cookieless, EU-hosted; only on the published site, not in local previews. */}}
+{{- if hugo.IsProduction }}
+<script data-goatcounter="https://kinethos.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end -}}

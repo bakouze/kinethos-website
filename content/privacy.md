@@ -3,7 +3,7 @@ title: "Privacy Policy"
 date: 2026-11-29
 ---
 
-*Last updated: 30 November 2026.*
+*Last updated: 1 December 2026.*
 
 Kinethos is a **desktop app** for planning endurance training. It is built to keep your data on your own computer. This policy explains what data it uses, where that data lives, and what leaves your machine (very little).
 
@@ -15,7 +15,7 @@ Everything Kinethos stores is kept **on your computer**, in the app's data folde
 - your activities and daily health data synced from Garmin Connect, and the original activity files;
 - your settings.
 
-There is **no Kinethos account, no Kinethos server, no analytics and no telemetry**. We (the people behind Kinethos) never receive your data.
+There is **no Kinethos account, no Kinethos server, and no tracking of how you use the app**. We (the people behind Kinethos) never receive your training or health data.
 
 ## 2. Garmin Connect
 
@@ -30,7 +30,7 @@ Kinethos shows Garmin data with a "Garmin Connect" credit, as Garmin's developer
 
 ## 3. App updates
 
-When Kinethos starts (you can turn this off in Settings → Updates) or when you click **Check now**, it downloads one small public file, `kinethos-training.com/releases/latest.json` (installs from before December 2026 use the same file on kinethos-ai.com), to see whether a newer version exists. Nothing about you or your data is sent: it is a plain download, like opening a web page. Like any website, the server sees your IP address in its standard access logs. An update is only downloaded and installed when you click **Install**, and only if it carries the Kinethos signature.
+When Kinethos starts (you can turn this off in Settings → Updates) or when you click **Check now**, it downloads one small public file, `kinethos-training.com/releases/latest.json` (installs from before December 2026 use the same file on kinethos-ai.com), to see whether a newer version exists. The request says which **version of Kinethos** you run, your **operating system** (Windows, macOS or Linux) and your processor type (for example `?v=0.9.0&os=darwin&arch=aarch64`), so we can count how many installs use each version. Nothing else is sent: no identifier, nothing about you or your training. Like any website, the server sees your IP address in its access logs (section 10). Turning the update check off stops these requests. An update is only downloaded and installed when you click **Install**, and only if it carries the Kinethos signature.
 
 ## 4. Strava exports and activity files
 
@@ -58,6 +58,14 @@ Uninstalling the app leaves its data folder in place so a reinstall keeps your p
 
 A hosted web version with accounts may come later. It would have its own terms and privacy policy, published here **before** any data is collected. It would cover data hosting in the EU, deletion on request, and consent for Garmin data and any AI processing.
 
-## 10. Contact
+## 10. This website, downloads and update checks
+
+- **Access logs.** The servers that deliver this website, the downloads and the update file (Amazon CloudFront, operated for us by Amazon Web Services) record each request: the page or file, the time, your IP address, your browser's user agent and the referring page. We use them only to count downloads per version, update checks per version and operating system, and page views. The raw logs are stored in a private bucket in the EU (Ireland) and **deleted automatically after 90 days**; we keep only the counts.
+- **Visitor statistics.** This website counts visits with [GoatCounter](https://www.goatcounter.com/help/privacy), hosted in the EU (Finland and Germany). It sets **no cookies**, stores no IP addresses or full user agents, and keeps only daily totals (pages, referrers, browser, operating system, country, screen size). The app itself never contacts GoatCounter.
+- **Search.** We use Google Search Console to see how this website appears in Google's search results. It adds nothing to the website and collects nothing from your visit.
+
+There is no advertising tracker, no Google Analytics and no cookie on this website.
+
+## 11. Contact
 
 Questions about this policy or your data: [privacy@kinethos-ai.com](mailto:privacy@kinethos-ai.com).

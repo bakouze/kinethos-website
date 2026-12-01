@@ -180,6 +180,7 @@ Most decisions were made in late November 2026, while building the proof of conc
 | D114 📋 | Season becomes the place to plan one build week by week, between Macro plan (years) and Week (days) | The planned-vs-actual charts told little about the blocks ahead and allowed no changes |
 | D115 📋 | A coach view: several athletes, their plans edited in the app before the files are shared; the Share panel waits for it | Sharing felt like an afterthought for someone coaching several runners |
 | D116 🚧 | Season shows one build: a chart of phases and weekly km with the race-day forecast on the same weeks, and a ledger of weeks by phase; weekly km, lighter weeks, phase ends and each week's key sessions change there, with what each option trains | Chosen from three mockups; one week axis makes a phase read straight down to its impact |
+| D117 🚧 | Count downloads and installs from our own server logs (the update check says its version and operating system, nothing else; raw logs deleted after 90 days), website visits with a cookieless EU-hosted counter (GoatCounter), search with Google Search Console; no tracking of how the app is used, no Google Analytics | Before telling more people about Kinethos, know how many download it, keep it, and find the site, without giving up its privacy |
 | D113 🚧 | A UI/UX audit against published practice (usability, WCAG 2.2, data presentation): 24 findings, all fixed in a first round | After nine phases of features, check the whole app with fresh eyes before more people use it |
 
 ## Ways of working
