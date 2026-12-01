@@ -3,9 +3,14 @@ title: Macro plan
 weight: 2
 ---
 
-The multi-year view: races, goals and training blocks on one timeline.
+The multi-year view, in the order you plan: **1 · races and goals**, **2 · the years to them** on one timeline, **3 · the blocks and their checks**.
 
 ![Macro plan: a marathon plan's phases on the timeline, the checks, and the threshold block in the editor (demo athlete)](/images/macro-plan.jpg)
+
+## Races and goals
+
+- **Races**: date, sport, distance, priority A/B/C, "date TBC", and the result once raced.
+- **Goals**: a time at a race (*sub-3:00 at Valencia 2027*), a long-term target at a distance you pick (*sub-2:50 marathon by 2029*, *sub-39 10K by June*), or a consistency goal (*≥ 40 km/week running outside recovery and taper*). The form shows what the target means (its VDOT and marathon equivalent) and refuses a time that doesn't fit its distance, such as a 10K time saved as a marathon.
 
 ## Timeline
 
@@ -22,11 +27,6 @@ Each block has a type (recovery, aerobic base, aerobic volume, maintenance, spee
 - **Weeks follow the volume.** Runs per week come from the week's km (about one run per 10 km), with enough runs that no easy run passes 75 minutes, and a rest day kept. You can also set runs per week on any block. The block type keeps its quality sessions.
 - **From the library.** The editor shows the type's purpose and its library defaults (length, ramp, cutbacks), with the km starting where the previous block ends. *Use these* applies them, and a **typical week** previews the sessions before you save.
 - **Replace from library.** Rebuild a block over the same weeks as another type, with the template's ramp and cutbacks and km that join the blocks around it, in one undo step.
-
-## Races and goals
-
-- **Races**: date, sport, distance, priority A/B/C, "date TBC", and the result once raced.
-- **Goals**: a time at a race (*sub-3:00 at Valencia 2027*), a long-term target (*sub-2:50 marathon by 2029*), or a consistency goal (*≥ 40 km/week running outside recovery and taper*).
 
 ## Sharing plans
 

@@ -3,7 +3,7 @@ title: Where I stand
 weight: 1
 ---
 
-The starting page answers one question: *how fit am I, and how far am I from my goal?* It opens with an **at-a-glance** band (your goal, today's marathon estimate, your fitness trend, what limits you, and your next key session, each a click away from its detail), then five sections with a bar to jump between them.
+The starting page answers one question: *how fit am I, and how far am I from my goal?* It opens with an **at-a-glance** band (your next goal at any distance, today's estimate for that distance, your fitness trend, what limits you, and your next key session, each a click away from its detail), then five sections with a bar to jump between them.
 
 Every number with a dotted underline opens a side panel explaining it: the formula with your own values, how it's computed, its limits, its evidence level and its sources (see [Methods & research](../../methods/)).
 
@@ -31,9 +31,9 @@ Your training against what the goal needs, over 3 or 6 months, each as a bar whe
 - **Speed**: best 1–5 km efforts;
 - **Threshold**: best 30–60 minute efforts;
 - **Holding the pace**: heart-rate drift on steady runs of 60′+ and slowing in the last third of long runs;
-- **Endurance**: weekly volume and long runs (marathon shape at your goal's level).
+- **Endurance**: weekly volume and long runs (marathon shape at your goal's level, against what your goal's distance needs: a 10K needs far less than a marathon).
 
-The weakest area is tagged **limiter**, with a suggestion that maps to a [plan library](../plan-library/) block. Efforts come from your Garmin activity files. They are rarely all-out inside training runs, so treat speed and threshold as lower bounds.
+The weakest of the areas that decide your goal's distance is tagged **limiter** (the others that decide it are tagged **key**), with a suggestion that maps to a [plan library](../plan-library/) block. Efforts come from your Garmin activity files. They are rarely all-out inside training runs, so treat speed and threshold as lower bounds.
 
 ## Recovery
 

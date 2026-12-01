@@ -36,7 +36,7 @@ The proof of concept was planned as four weeks of ~10 hours, starting late Novem
 | **11 · UI/UX audit** | The whole app checked against published usability, accessibility and data-presentation practice: an at-a-glance summary, one marathon estimate as a range, wording for any watch, readable timeline, small-window layout, keyboard and screen-reader fixes | In progress (round 1 done December 2026) |
 | **12 · Season view** | Season plans one build at a time: phases and weekly km you drag, the race-day forecast on the same weeks, weeks grouped by phase, lighter weeks and each week's key sessions chosen with what each option trains | Done (December 2026) |
 | **13 · Coach view** | A coach mode: several athletes, their plans edited with the same Macro, Season and Week tools before the files are shared; replaces the Share panel | Planned |
-| **14 · Reach** | Downloads per version, installs per version and operating system from the update check, website visits without cookies, search traffic; no tracking inside the app | In progress |
+| **14 · Reach** | Downloads per version, installs per version and operating system from the update check, website visits without cookies, search traffic; no tracking inside the app | Done (December 2026) |
 | **8 · Coaching platform** | Athlete and coach accounts on the web app: a coach plans for several athletes, both see the same plan and checks, comments on sessions; server-side sync with Garmin, Coros, Polar and Suunto | Long term |
 
 Order: 6 → 7 → 4 → 5 → 8. Why these watches: Garmin dominates data-focused runners, Apple Watch is the most common watch among new runners but has no desktop or web API (files only, or an iPhone app), Coros is the fastest-growing brand, and every brand exports FIT files.

@@ -14,7 +14,9 @@ Season shows **one build at a time**: the weeks of running blocks that lead to a
 
 ## Race day if you run this build
 
-For a marathon with a goal time, the same chart continues below the bars, on the same weeks: what each block does to five qualities, and where each could be on race day (in the right-hand column).
+For a race with a goal time, at any distance from the 5K to the marathon, the same chart continues below the bars, on the same weeks: what each block does to five qualities, and where each could be on race day (in the right-hand column).
+
+- **What decides the distance.** A 5K is run near VO2max, a marathon well below threshold for hours, so the qualities that matter differ: VO2max and speed for a 5K, VO2max and threshold for a 10K, threshold and endurance for a half, threshold, endurance and durability for a marathon. These carry a **key** tag and come first, and the gap named on top is the weakest of them. Endurance is measured against what the distance needs (a 10K needs far less volume than a marathon), and the long runs that build durability are shorter for shorter races.
 
 - **Blocks × qualities:** for **VO2max**, **speed & economy**, **threshold**, **durability** and **endurance**, each block shows whether it develops (↑), maintains (=) or lets the quality fade (↓). Kinethos reads it from the sessions the block actually plans: minutes at interval, repetition and threshold pace, strength work, the longest run, and the volume. Hover a cell for the dose behind it.
 - **A range per quality,** as a percentage of the level your goal needs, chained block by block to race day. The directions come from research: intervals for VO2max, high intensity for a trained runner's threshold, strength work for economy, and fitness fading within weeks without its stimulus unless intensity is kept. How much each block adds is Kinethos's own estimate, kept wide on purpose: published gains come mostly from untrained people and shrink as fitness rises.

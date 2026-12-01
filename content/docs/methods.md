@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
+In total: 73 methods, 59 sources (10 A, 24 B, 32 C, 7 definitions).
 
 ## Shape & race
 
@@ -30,7 +30,7 @@ In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
 | **Race-time equivalence (Riegel)** | **B** · Published model or practice | Converts a time at one distance into an equivalent time at another. | [Riegel 1981](#src-riegel1981) |
 | **Cycling credit** | **C** · Kinethos heuristic | Counts some of your riding as running-equivalent km in weekly volume, because aerobic fitness partly transfers. | [Tanaka 1994](#src-tanaka1994) *(context)* |
 | **Block window** | **C** · Kinethos heuristic | The period running readiness is measured over: the current marathon block, not the whole last half-year. | – |
-| **What the goal needs** | **B** · Published model or practice | The VDOT, weekly km and long runs a marathon goal time needs. | [RUNALYZE source](#src-runalyzecode), [Daniels & Gilbert 1979](#src-danielsgilbert1979) |
+| **What the goal needs** | **B** · Published model or practice | The VDOT a goal time needs at its distance, and the endurance (marathon shape) that distance needs. | [RUNALYZE source](#src-runalyzecode), [Daniels & Gilbert 1979](#src-danielsgilbert1979) |
 | **Target race pace** | **C** · Kinethos heuristic | Three paces for the next marathon: target, speed limit and cautious. | – |
 | **Pacing plan** | **B** · Published model or practice | How to spread the target pace over the race: a controlled start, then even. | [Smyth 2018](#src-smyth2018), [Smyth 2021](#src-smyth2021) |
 | **Marathon estimate (one range)** | **C** · Kinethos heuristic | The marathon time your training supports, as a range: the three models (volume and pace, speed, endurance) are its spread, and the middle one is the most likely. | [Tanda 2011](#src-tanda2011) *(context)*, [Daniels' Running Formula](#src-danielsformula) *(context)*, [RUNALYZE: Marathon shape](#src-runalyzeshape) *(context)* |
@@ -113,6 +113,7 @@ In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
 | **Peak volume for the goal** | **C** · Kinethos heuristic | Compares the plan's peak weekly running with what's typical for the marathon goal time. | [Doherty et al. 2020](#src-doherty2020) *(context)* |
 | **Long runs of 32 km or more** | **C** · Kinethos heuristic | Counts the runs of 32 km or more in the 16 weeks before a marathon, and notes when there are fewer than two. | [Doherty et al. 2020](#src-doherty2020) *(context)*, [Knopp et al. 2024](#src-knopp2024) *(context)* |
 | **Plan structure checks** | **C** · Kinethos heuristic | Overlapping blocks, unplanned weeks, A races too close together, a plan starting far above current volume, a goal without a race. | [Nielsen et al. 2014](#src-nielsen2014) *(context)*, [Fredette et al. 2022](#src-fredette2022) *(context)* |
+| **What decides each race distance** | **C** · Kinethos heuristic | The qualities that decide a 5K, 10K, half or marathon: the forecast's and the profile's gap is the weakest of these. | [Daniels & Gilbert 1979](#src-danielsgilbert1979) *(context)*, [Bassett & Howley 2000](#src-bassetthowley2000) *(context)*, [Abad et al. 2016](#src-abad2016) *(context)*, [Fokkema et al. 2020](#src-fokkema2020) *(context)*, [Jones 2024](#src-jones2024) *(context)*, [Hunter et al. 2025](#src-hunter2025) *(context)*, [Thuany et al. 2026](#src-thuany2026) *(context)*, [RUNALYZE: Marathon shape](#src-runalyzeshape) *(context)* |
 
 ## Plan library
 
@@ -132,6 +133,8 @@ In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
 
 ## Sources
 
+- <a id="src-abad2016"></a>Abad CCC, Barros RV, Bertuzzi R, Gagliardi JFL, Lima-Silva AE, Lambert MI, Pires FO. 10 km running performance predicted by a multiple linear regression model with allometrically adjusted variables. J Hum Kinet. 2016;51:193–200. [doi:10.1515/hukin-2015-0182](https://doi.org/10.1515/hukin-2015-0182) · checked 2026-12-01.  
+  *In 18 trained men, 10 km time correlated with peak treadmill velocity and running economy (83 % of the variance together), not with VO2max alone.*
 - <a id="src-bacon2013"></a>Bacon AP, Carter RE, Ogle EA, Joyner MJ. VO2max trainability and high intensity interval training in humans: a meta-analysis. PLoS ONE. 2013;8(9):e73182. [doi:10.1371/journal.pone.0073182](https://doi.org/10.1371/journal.pone.0073182) · checked 2026-11-30.  
   *37 studies, 334 untrained to recreationally active adults, 6–13 weeks of intervals: VO2max +0.51 L/min (95 % CI 0.43–0.60), ~0.8–0.9 L/min with longer intervals.*
 - <a id="src-balsalobre2016"></a>Balsalobre-Fernández C, Santos-Concejero J, Grivas GV. Effects of strength training on running economy in highly trained runners: a systematic review with meta-analysis of controlled trials. J Strength Cond Res. 2016;30(8):2361–2368. [doi:10.1519/JSC.0000000000001316](https://doi.org/10.1519/JSC.0000000000001316) · checked 2026-11-30.  
@@ -140,6 +143,8 @@ In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
   *Randomized trial of five uphill interval programmes (6 weeks, well-trained runners): any high-intensity uphill interval training benefited 5 km time-trial performance; the highest intensity improved running economy most.*
 - <a id="src-barnes2015"></a>Barnes KR, Kilding AE. Strategies to improve running economy. Sports Med. 2015;45(1):37–56. [doi:10.1007/s40279-014-0246-y](https://doi.org/10.1007/s40279-014-0246-y) · checked 2026-11-30.  
   *Running economy improves with endurance training (history and volume), uphill and level high-intensity intervals, and short-term resistance and plyometric training.*
+- <a id="src-bassetthowley2000"></a>Bassett DR, Howley ET. Limiting factors for maximum oxygen uptake and determinants of endurance performance. Med Sci Sports Exerc. 2000;32(1):70–84. [doi:10.1097/00005768-200001000-00012](https://doi.org/10.1097/00005768-200001000-00012) · checked 2026-12-01.  
+  *VO2max sets the upper limit for endurance performance; running economy and the fraction of VO2max used also count; the speed at lactate threshold integrates all three and is the best physiological predictor of distance running performance.*
 - <a id="src-bosquet2007"></a>Bosquet L, Montpetit J, Arvisais D, Mujika I. Effects of tapering on performance: a meta-analysis. Med Sci Sports Exerc. 2007;39(8):1358–1365. [doi:10.1249/mss.0b013e31806010e0](https://doi.org/10.1249/mss.0b013e31806010e0) · checked 2026-11-30.  
   *Meta-analysis of 27 studies: the best taper lasts about 2 weeks and cuts volume by 41–60 % exponentially, keeping intensity and frequency.*
 - <a id="src-buchheit2014"></a>Buchheit M. Monitoring training status with HR measures: do all roads lead to Rome? Front Physiol. 2014;5:73. [doi:10.3389/fphys.2014.00073](https://doi.org/10.3389/fphys.2014.00073) · checked 2026-11-30.  
@@ -162,6 +167,8 @@ In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
   *85 studies, 137 cohorts: average weekly distance, runs per week, the biggest single week, runs of 32 km or more, the longest run, training pace and weekly hours were each associated with faster marathon times (R² 0.38–0.81).*
 - <a id="src-doma2014"></a>Doma K, Deakin GB. The acute effects intensity and volume of strength training on running performance. Eur J Sport Sci. 2014;14(2):107–115. [doi:10.1080/17461391.2012.726653](https://doi.org/10.1080/17461391.2012.726653) · checked 2026-11-30.  
   *15 trained runners: high-intensity strength sessions reduced time to exhaustion above the anaerobic threshold 6 hours later; running economy below threshold was unaffected.*
+- <a id="src-fokkema2020"></a>Fokkema T, van Damme AADN, Fornerod MWJ, de Vos RJ, Bierma-Zeinstra SMA, van Middelkoop M. Training for a (half-)marathon: training volume and longest endurance run related to performance and running injuries. Scand J Med Sci Sports. 2020;30(9):1692–1704. [doi:10.1111/sms.13725](https://doi.org/10.1111/sms.13725) · checked 2026-12-01.  
+  *Recreational runners (556 half, 441 marathon): half: > 32 km/week and a longest run > 21 km went with faster finishes; marathon: < 40 km/week slower, > 65 faster, a longest run < 25 km slower; no link with injuries. Observational.*
 - <a id="src-fredette2022"></a>Fredette A, Roy JS, Perreault K, Dupuis F, Napier C, Esculier JF. The association between running injuries and training parameters: a systematic review. J Athl Train. 2022;57(7):650–671. [doi:10.4085/1062-6050-0195.21](https://doi.org/10.4085/1062-6050-0195.21) · checked 2026-11-30.  
   *36 studies, 23,047 runners: evidence linking weekly distance, duration, frequency, intensity or recent changes in them to running injuries was conflicting; caution when recommending progressions.*
 - <a id="src-frieldecoupling"></a>Friel J. Aerobic endurance and decoupling. TrainingPeaks. [www.trainingpeaks.com/learn/articles/aerobic-endurance-and-decoupling/](https://www.trainingpeaks.com/learn/articles/aerobic-endurance-and-decoupling/) · checked 2026-11-30.  
@@ -180,6 +187,8 @@ In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
   *Balanced = 7-day average inside the personal baseline, built over about 3 weeks of nights. Cut-offs aren't published.*
 - <a id="src-haugen2022"></a>Haugen T, Sandbakk Ø, Seiler S, Tønnessen E. The training characteristics of world-class distance runners: an integration of scientific literature and results-proven practice. Sports Med Open. 2022;8:46. [doi:10.1186/s40798-022-00438-7](https://doi.org/10.1186/s40798-022-00438-7) · checked 2026-12-01.  
   *59 world-class runners and 16 coaches: ≥ 80 % of running at low intensity all year; typical sessions: threshold runs of 20–50′, threshold intervals of 3–15′ at about half-marathon pace (e.g. 10–12 × 1000 m / 1′, 6–8 × 1500–2000 m / 1–2′), VO2max intervals of 2–4′ at 3–10K pace, uphill runs and hill repeats, fartlek, long runs of 75–165′ for marathoners, progressive long runs; general → specific preparation before a marathon. Results-proven practice, not controlled trials.*
+- <a id="src-hunter2025"></a>Hunter B, Maunder E, Jones AM, Gallo G, Muniz-Pumares D. Durability as an index of endurance exercise performance: methodological considerations. Exp Physiol. 2025;110(11):1612–1624. [doi:10.1113/ep092120](https://doi.org/10.1113/ep092120) · checked 2026-12-01.  
+  *Durability is the resilience to the deterioration of physiological variables and performance during prolonged exercise; greater relative intensity and duration cause more marked deterioration.*
 - <a id="src-impellizzeri2020"></a>Impellizzeri FM, Tenan MS, Kempton T, Novak A, Coutts AJ. Acute:chronic workload ratio: conceptual issues and fundamental pitfalls. Int J Sports Physiol Perform. 2020;15(6):907–913. [doi:10.1123/ijspp.2019-0864](https://doi.org/10.1123/ijspp.2019-0864) · checked 2026-11-30.  
   *The ACWR is not a valid causal factor for injury; as a ratio it adds noise and statistical artefacts.*
 - <a id="src-jones2024"></a>Jones AM. The fourth dimension: physiological resilience as an independent determinant of endurance exercise performance. J Physiol. 2024;602(17):4113–4128. [doi:10.1113/JP284205](https://doi.org/10.1113/JP284205) · checked 2026-11-30.  
@@ -236,6 +245,8 @@ In total: 72 methods, 54 sources (10 A, 24 B, 31 C, 7 definitions).
   *Some VO2max gains transfer between modes, but cross-training never beat sport-specific training.*
 - <a id="src-tanda2011"></a>Tanda G. Prediction of marathon performance time on the basis of training indices. J Hum Sport Exerc. 2011;6(3):511–520. [doi:10.4100/jhse.2011.63.05](https://doi.org/10.4100/jhse.2011.63.05) · checked 2026-11-30.  
   *Marathon pace from mean weekly km and mean training pace over the 8 weeks before the race. 22 runners, 46 marathons of 2:47–3:36, standard error ≈ 4 min.*
+- <a id="src-thuany2026"></a>Thuany M, Silva M, Fernandes M, Knechtle B, Weiss K, Rosemann T, et al. A systematic review of the factors associated with performance in non-elite runners. J Funct Morphol Kinesiol. 2026;11(1):124. [doi:10.3390/jfmk11010124](https://doi.org/10.3390/jfmk11010124) · checked 2026-12-01.  
+  *Systematic review (66 studies, 5 km to ultras): the relevance of a predictor differs by race distance, physiological aspects becoming less important at the marathon and beyond; training variables relate to performance.*
 - <a id="src-treff2019"></a>Treff G, Winkert K, Sareban M, Steinacker JM, Sperlich B. The polarization-index: a simple calculation to distinguish polarized from non-polarized training intensity distributions. Front Physiol. 2019;10:707. [doi:10.3389/fphys.2019.00707](https://doi.org/10.3389/fphys.2019.00707) · checked 2026-11-30.  
   *Training intensity is commonly split by physiological thresholds into a three-zone model (low, threshold, high), the model predominantly used in research.*
 - <a id="src-watson2015"></a>Watson NF, Badr MS, Belenky G, et al. Recommended amount of sleep for a healthy adult: a joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep. 2015;38(6):843–844. [doi:10.5665/sleep.4716](https://doi.org/10.5665/sleep.4716) · checked 2026-11-30.  
