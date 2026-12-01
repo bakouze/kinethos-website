@@ -1,7 +1,14 @@
 ---
 title: Blog
+# Hidden for now (2026-12-01): not built or listed until there is more to read.
+build:
+  render: never
+  list: never
 cascade:
   type: blog
+  build:
+    render: never
+    list: never
 ---
 
 Writing about Kinethos and self-coached endurance training.

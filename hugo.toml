@@ -64,10 +64,6 @@ enableGitInfo = true
     pageRef = "/docs"
     weight = 2
   [[menu.main]]
-    name = "Blog"
-    pageRef = "/blog"
-    weight = 3
-  [[menu.main]]
     name = "Search"
     weight = 4
     [menu.main.params]
