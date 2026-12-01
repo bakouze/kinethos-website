@@ -26,6 +26,7 @@ weight: 8
 | **8 · Coaching platform** | Long term | Builds on the web app |
 | **9 · Brand** | ✅ Done | New screenshots on this site |
 | **10 · Workout variety** | ✅ Done | Strength sessions and a training-monotony check, later |
+| **11 · UI/UX audit** | In progress | Round 1 done (24 fixes); next: the Share panel, a coach reading progress, a screen-reader pass, a session with a first-time athlete, then the website |
 
 ## Done
 

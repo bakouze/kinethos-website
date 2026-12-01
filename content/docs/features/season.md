@@ -17,7 +17,7 @@ It forecasts what the plan trains, not the race: taper, health and the day itsel
 
 The next 3 or 6 months, plus the last 6 weeks for context, week by week.
 
-![Season view: running, cycling and load per week, planned vs actual](/images/season.jpg)
+![Season view: the forecast per quality to race day (weakest first) and running per week, planned vs actual (demo athlete)](/images/season.jpg)
 
 - **Three small charts**: running km, cycling km (commute included) and load (all sports). Planned volume as columns, what you actually did as dots; past weeks show the plan faded.
 - **▲ Planned ramp**: running km more than 15 % above the highest of the previous three weeks.

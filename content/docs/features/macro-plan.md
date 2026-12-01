@@ -5,7 +5,7 @@ weight: 2
 
 The multi-year view: races, goals and training blocks on one timeline.
 
-![Macro plan with the marathon build selected in the block editor](/images/macro-plan.jpg)
+![Macro plan: a marathon plan's phases on the timeline, the checks, and the threshold block in the editor (demo athlete)](/images/macro-plan.jpg)
 
 ## Timeline
 

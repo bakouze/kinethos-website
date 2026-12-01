@@ -3,26 +3,26 @@ title: Where I stand
 weight: 1
 ---
 
-The starting page answers one question: *how fit am I, and how far am I from my goal?* It has five sections, with a bar at the top to jump between them.
+The starting page answers one question: *how fit am I, and how far am I from my goal?* It opens with an **at-a-glance** band (your goal, today's marathon estimate, your fitness trend, what limits you, and your next key session, each a click away from its detail), then five sections with a bar to jump between them.
 
 Every number with a dotted underline opens a side panel explaining it: the formula with your own values, how it's computed, its limits, its evidence level and its sources (see [Methods & research](../../methods/)).
 
-![Shape & race: three marathon predictions, the effective-VDOT trend and marathon shape](/images/shape-and-race.jpg)
+![Where I stand: the at-a-glance band, readiness, recovery and the marathon estimate as a range with its pacing plan (demo athlete)](/images/shape-and-race.jpg)
 
 ## Readiness
 
-- **Training load**: fitness (CTL), fatigue (ATL) and form (TSB) across all sports; running and cycling km per week (last 4 weeks); your peak running week.
-- **Recovery today**: resting heart rate, overnight HRV (with Garmin's status), sleep and morning Body Battery. Each is a 7-day average compared with your usual (days 8–60). Notes appear only when something stands out, e.g. resting HR 5 bpm above usual.
+- **Training load**: fitness, fatigue and form (CTL, ATL and TSB) across all sports; running km per week (and cycling, if you ride) over the last 4 weeks; your peak running week.
+- **Recovery today**: resting heart rate, overnight HRV, sleep and, from a Garmin, its HRV status and morning Body Battery. Each is a 7-day average compared with your usual (days 8–60). Notes appear only when something stands out, for example a resting heart rate 5 bpm above usual.
 
 ## Shape & race
 
-A marathon prediction **from your actual training**, from three angles:
+A marathon estimate **from your actual training**, shown as **one range** (for example *3:19–4:11, most likely about 3:42*) with a pacing plan for the most likely time. The range spans three ways of reading the same training, under *How the estimate is built*:
 
-- **Volume + pace (Tanda 2011)**, the headline: your weekly km and average training pace over the last 8 weeks.
-- **Speed says**: your *effective VDOT*, read from the pace and heart rate of every run over the last 30 days.
-- **Endurance says**: the same VDOT adjusted for **marathon shape** (Runalyze's method): weekly volume and long runs against what a marathon at that VDOT needs.
+- **From volume and pace** (Tanda 2011): your weekly km and average training pace over the last 8 weeks.
+- **From your speed**: your *running fitness* (VDOT), read from the pace and heart rate of every run over the last 30 days.
+- **From your endurance**: the same score adjusted for **marathon readiness** (Runalyze's marathon shape): weekly volume and long runs against what a marathon at that level needs.
 
-The gap between *speed* and *endurance* points to your limiter. Cycling is credited in weekly volume (≈ 3 km of cycling per running km), shown next to the running-only value. The section also has the effective-VDOT trend with your goal's line, marathon-shape bars, a 5K → marathon table, and your **training paces and fitness tests**. See [Training model](../../training-model/) for the formulas.
+A wide range means speed and endurance disagree: the gap points to your limiter. Cycling is credited in weekly volume (≈ 3 km of cycling per running km), shown next to the running-only value. The section also has the effective-VDOT trend with your goal's line, marathon-shape bars, a 5K → marathon table, and your **training paces and fitness tests**. See [Training model](../../training-model/) for the formulas.
 
 ## Profile
 

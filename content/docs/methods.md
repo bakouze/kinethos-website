@@ -16,7 +16,7 @@ Sources were checked one by one: DOIs against their Crossref records, RUNALYZE's
 - **C** · Kinethos heuristic: Kinethos's own rule or calibration, with no published source. The decision log gives the reasoning.
 - Definition: A plain count, sum or average.
 
-In total: 69 methods, 54 sources (10 A, 24 B, 28 C, 7 definitions).
+In total: 71 methods, 54 sources (10 A, 24 B, 30 C, 7 definitions).
 
 ## Shape & race
 
@@ -33,6 +33,7 @@ In total: 69 methods, 54 sources (10 A, 24 B, 28 C, 7 definitions).
 | **What the goal needs** | **B** · Published model or practice | The VDOT, weekly km and long runs a marathon goal time needs. | [RUNALYZE source](#src-runalyzecode), [Daniels & Gilbert 1979](#src-danielsgilbert1979) |
 | **Target race pace** | **C** · Kinethos heuristic | Three paces for the next marathon: target, speed limit and cautious. | – |
 | **Pacing plan** | **B** · Published model or practice | How to spread the target pace over the race: a controlled start, then even. | [Smyth 2018](#src-smyth2018), [Smyth 2021](#src-smyth2021) |
+| **Marathon estimate (one range)** | **C** · Kinethos heuristic | The marathon time your training supports, as a range: the three models (volume and pace, speed, endurance) are its spread, and the middle one is the most likely. | [Tanda 2011](#src-tanda2011) *(context)*, [Daniels' Running Formula](#src-danielsformula) *(context)*, [RUNALYZE: Marathon shape](#src-runalyzeshape) *(context)* |
 
 ## Training profile
 
@@ -83,6 +84,7 @@ In total: 69 methods, 54 sources (10 A, 24 B, 28 C, 7 definitions).
 
 | Method | Evidence | What it is | Sources |
 |---|---|---|---|
+| **Planned vs done (one run)** | **C** · Kinethos heuristic | How a run compares with the session planned that day: distance, time, time at marathon pace or faster, load, and rep by rep when the laps line up. | [Daniels' Running Formula](#src-danielsformula) *(context)* |
 | **Single-run spike** | **A** · Research | Warns when a run is more than 10 % longer than your longest run of the previous 30 days. | [Frandsen et al. 2025](#src-frandsen2025) |
 | **Acute:chronic workload ratio** | **A** · Research | Last 7 days' average daily load against the last 28 days'. Shown as information when it peaks above 1.5. | [Gabbett 2016](#src-gabbett2016), [Impellizzeri et al. 2020](#src-impellizzeri2020) |
 | **Quality session limits** | **B** · Published model or practice | Limits on how much work at one intensity a single session should hold, relative to the week. | [Daniels' Running Formula](#src-danielsformula) |
