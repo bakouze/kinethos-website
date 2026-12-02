@@ -7,6 +7,13 @@ weight: 2
 
 What changed in each version, newest first. Kinethos shows the same notes when it offers an update (everything since your version) and once after the update installs. To get the latest version, see [Download](/download/); an installed Kinethos updates itself.
 
+## 0.10.4
+
+*2 December 2026*
+
+- **Support Kinethos:** Settings has a new card that opens kinethos-training.com/support/, where you can support Kinethos with a one-off contribution through Ko-fi. It's entirely optional and everything works the same either way; the app never asks and never contacts Ko-fi itself.
+- **Feedback:** the form now asks you to leave out health details and to crop screenshots to the part that matters, as the updated privacy policy explains.
+
 ## 0.10.3
 
 *1 December 2026*
