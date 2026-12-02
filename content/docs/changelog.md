@@ -7,6 +7,12 @@ weight: 2
 
 What changed in each version, newest first. Kinethos shows the same notes when it offers an update (everything since your version) and once after the update installs. To get the latest version, see [Download](/download/); an installed Kinethos updates itself.
 
+## 0.10.5
+
+*2 December 2026*
+
+- **Support button:** a small "Support Kinethos" button in the bottom-right corner, like on the website, opens kinethos-training.com/support/ in your browser. Don't want it? Untick *Show the Support button in the corner* in Settings → Support Kinethos.
+
 ## 0.10.4
 
 *2 December 2026*
