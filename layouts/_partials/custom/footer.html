@@ -1,0 +1,22 @@
+{{- /* Floating "Support" button (D127, KIN-36): our own link to /support/, no Ko-fi script (no third party on our pages, privacy policy §10). Hidden on /support/ itself and in print. */ -}}
+{{- $page := .context -}}
+{{- if and site.Params.kofi (ne $page.RelPermalink "/support/") }}
+<style>
+  .kin-support-fab { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 40;
+    display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px;
+    background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 14px; text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35); transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .kin-support-fab:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4); }
+  .kin-support-fab:focus-visible { outline: 2px solid var(--cap, #fff); outline-offset: 3px; }
+  .kin-support-fab svg { width: 20px; height: 20px; flex: none; }
+  @media (max-width: 640px) { .kin-support-fab { padding: 12px; } .kin-support-fab span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
+  @media (prefers-reduced-motion: reduce) { .kin-support-fab { transition: none; } .kin-support-fab:hover { transform: none; } }
+  @media print { .kin-support-fab { display: none; } }
+</style>
+<a class="kin-support-fab" href="{{ "support/" | relURL }}" title="Kinethos is free. If it helps your training, you can support it.">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M4 8h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M16 9h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c0 1 1 1 1 2M12 3.5c0 1 1 1 1 2"/>
+  </svg>
+  <span>Support Kinethos</span>
+</a>
+{{- end }}
