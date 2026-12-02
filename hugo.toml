@@ -10,7 +10,7 @@ enableGitInfo = true
 [params]
   description = "Plan the seasons, not just the week. A local-first training planner that explains every number."
   # Ko-fi page name for /support/ (D127, KIN-36); empty = "coming soon" instead of the button.
-  kofi = ""
+  kofi = "kinethos"
   defaultTheme = "dark"
 
   [params.theme]
