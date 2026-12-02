@@ -5,7 +5,7 @@ weight: 8
 
 *Updated 1 December 2026.* Where every phase stands, what is left in each, and what comes next. The [roadmap](../roadmap/) explains the phases; the [decision log](../decisions/) records why.
 
-**Current version: 0.10.5** for Windows, macOS and Linux ([download](/download/)); installed apps update themselves. What changed in each version: [Changelog](/docs/changelog/).
+**Current version: 0.10.6** for Windows, macOS and Linux ([download](/download/)); installed apps update themselves. What changed in each version: [Changelog](/docs/changelog/).
 
 ## At a glance
 

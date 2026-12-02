@@ -7,6 +7,12 @@ weight: 2
 
 What changed in each version, newest first. Kinethos shows the same notes when it offers an update (everything since your version) and once after the update installs. To get the latest version, see [Download](/download/); an installed Kinethos updates itself.
 
+## 0.10.6
+
+*2 December 2026*
+
+- The Support button keeps its blue colour when you point at it; in the dark theme it turned dark grey and became hard to read.
+
 ## 0.10.5
 
 *2 December 2026*
