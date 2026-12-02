@@ -5,7 +5,7 @@ title: "Download Kinethos"
 Kinethos is a free desktop app for Windows, macOS (Apple Silicon) and Linux. Your data stays on your computer: no account, no Kinethos server ([privacy](/privacy/)).
 
 {{< callout type="info" >}}
-Early version, made for a small group of runners coached by the author. The installers are **not code-signed yet**, so Windows and macOS warn you the first time; the steps below get past that. Once installed, Kinethos updates itself (signed updates; it asks before installing, and shows what's new since your version). What changed in each version: [Changelog](/docs/changelog/).
+Early version, made for a small group of runners coached by the author. The installers are **not code-signed yet**, so Windows and macOS warn you the first time; the steps below get past that. Once installed, Kinethos updates itself (signed updates; it asks before installing, and shows what's new since your version). What changed in each version: [Changelog](/docs/changelog/). Kinethos is free; if it helps your training, you can [support it](/support/).
 {{< /callout >}}
 
 {{< tabs >}}

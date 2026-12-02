@@ -9,7 +9,7 @@ Kinethos is a **desktop app** for planning endurance training. It is built to ke
 
 ## 1. Who is responsible
 
-Kinethos is a personal, non-commercial project by **Guillaume Boulanger**, who lives in Luxembourg. He is the controller, under the EU General Data Protection Regulation (GDPR), for the data described in sections 4, 10 and 11. Contact: [privacy@kinethos-training.com](mailto:privacy@kinethos-training.com).
+Kinethos is a personal, non-commercial project by **Guillaume Boulanger**, who lives in Luxembourg. He is the controller, under the EU General Data Protection Regulation (GDPR), for the data described in sections 4, 10, 11 and 12. Contact: [privacy@kinethos-training.com](mailto:privacy@kinethos-training.com).
 
 The data the app keeps on your computer (sections 2 to 5) never reaches us: you alone control it.
 
@@ -54,7 +54,7 @@ The app uses **no artificial intelligence** and sends no data to any AI service.
 
 Kinethos does not sell your data, and the app sends none of your training or health data anywhere. You can choose to share with a coach or an athlete yourself: **plan files** and **progress files** (Macro plan → Share) are files saved on your computer that you send however you like. A progress file holds weekly summaries (running km planned and done, number of runs, longest run, time per intensity), your 30-minute tests, races and goals, your current fitness and your plan ahead. It holds **no** activity names, routes, heart-rate recordings or daily health data.
 
-For the data we do receive (sections 4, 10 and 11), these services process it on our behalf, under their data processing terms:
+For the data we do receive (sections 4, 10 and 11), these services process it on our behalf, under their data processing terms (supporting Kinethos through Ko-fi is described in section 12):
 
 | Service | What for | Where |
 |---|---|---|
@@ -91,16 +91,20 @@ There is no advertising tracker, no Google Analytics and no cookie on this websi
 
 **Why we may:** our legitimate interest in handling the reports you choose to send and improving Kinethos (GDPR Article 6(1)(f)); for *Write back to me*, your consent (Article 6(1)(a)), which you can withdraw at any time by asking us.
 
-## 12. Your rights
+## 12. Supporting Kinethos
 
-For the data we hold about you (sections 4, 10 and 11) you can ask for **access** to it, its **correction** or **deletion**, to **restrict** its processing, to **object** to it, and to receive it in a portable format, and you can withdraw a consent at any time. Write to [privacy@kinethos-training.com](mailto:privacy@kinethos-training.com); we answer within one month. Access logs hold no name, so for those we may need the date and IP address concerned to find your requests.
+Supporting Kinethos is optional and happens outside the app: the [support page](/support/) links to [Ko-fi](https://ko-fi.com). Ko-fi and its payment processors (Stripe or PayPal) handle the payment under their own privacy policies; we never see your card or bank details. Ko-fi shows us the name and message you choose to leave and the amount, which we keep in our Ko-fi account to thank you and for our accounts, for as long as the law requires us to keep accounting records. **Why we may:** your contribution (GDPR Article 6(1)(b)) and our legal obligations for accounting (Article 6(1)(c)).
+
+## 13. Your rights
+
+For the data we hold about you (sections 4, 10, 11 and 12) you can ask for **access** to it, its **correction** or **deletion**, to **restrict** its processing, to **object** to it, and to receive it in a portable format, and you can withdraw a consent at any time. Write to [privacy@kinethos-training.com](mailto:privacy@kinethos-training.com); we answer within one month. Access logs hold no name, so for those we may need the date and IP address concerned to find your requests.
 
 If you think we handle your data wrongly, you can complain to the Luxembourg data protection authority, the **Commission nationale pour la protection des données** (CNPD, 15 Boulevard du Jazz, L-4370 Belvaux, [cnpd.public.lu](https://cnpd.public.lu/en/particuliers/faire-valoir/formulaire-plainte.html)), or to the authority where you live. We'd appreciate the chance to fix it first.
 
-## 13. Changes to this policy
+## 14. Changes to this policy
 
 When Kinethos starts handling data differently, this page changes first and the date at the top is updated. Significant changes are also listed in the [changelog](/docs/changelog/).
 
-## 14. Contact
+## 15. Contact
 
 Questions about this policy or your data: [privacy@kinethos-training.com](mailto:privacy@kinethos-training.com).

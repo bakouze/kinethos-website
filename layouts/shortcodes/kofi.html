@@ -1,0 +1,6 @@
+{{- /* Ko-fi button for /support/ (D127, KIN-36). The handle is params.kofi in hugo.toml; nothing loads from Ko-fi until the link is clicked. */ -}}
+{{- with site.Params.kofi -}}
+<p><a href="https://ko-fi.com/{{ . }}" rel="noopener" style="display:inline-block;padding:10px 18px;border-radius:6px;background:var(--accent);color:var(--accent-ink);font-weight:600;text-decoration:none">Support Kinethos on Ko-fi</a></p>
+{{- else -}}
+<p><em>The support link is coming soon.</em></p>
+{{- end -}}
